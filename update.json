@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.20","build":25,"mandatory":false,"releasedAt":"2026-11-30T05:14:18+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.20/mos-1.6.20-build31.apk"},"notes":"修切换面板主身行被分身 16 污染"}}
+{"app":"mos","latest":{"version":"1.6.21","build":32,"mandatory":false,"releasedAt":"2026-11-30T06:40:20+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.21/mos-1.6.21-build32.apk"},"notes":"1.6.21：App 侧上锁制度化 + 安全退出（退出登录）"}}
