@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.22","build":27,"mandatory":false,"releasedAt":"2026-11-30T08:20:45+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.22/mos-1.6.22-kak.apk"},"notes":""}}
+{"app":"mos","latest":{"version":"1.6.23","build":28,"mandatory":false,"releasedAt":"2026-11-30T12:21:24+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.23/mos-1.6.23-kak.apk"},"notes":"安全退出 v0.3：本地验密码 + 全量备份 + 对话退出 §13"}}
