@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.32","build":37,"mandatory":false,"releasedAt":"2026-12-02T19:35:14+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.32/mos-1.6.32-kak.apk"},"notes":"1.6.32：主身轮询、协调员黑箱漏消息、协调员文件链接、顶栏灯三档、新闻日期跑偏、429 口径；Kak 构建 6b0ff912"}}
+{"app":"mos","latest":{"version":"1.6.33","build":38,"mandatory":false,"releasedAt":"2026-12-03T05:34:39+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.33/mos-1.6.33-kak.apk"},"notes":""}}
