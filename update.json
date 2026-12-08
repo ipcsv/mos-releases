@@ -1,13 +1,13 @@
 {
   "app": "mos",
   "latest": {
-    "build": 60,
+    "build": 61,
     "downloads": {
-      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.63/mos-1.6.63-kak.apk"
+      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.64/mos-1.6.64-kak.apk"
     },
     "mandatory": false,
-    "notes": "1.6.63：彻底闭环基础 IM 基建。图标：自适应图标前景换成带眼睛的白笑脸（修复 1.6.62 空白图标）。窗口分离：好友窗只显示不回话（lulu 消息放左边），派发窗主身回话，两窗不再混成三方会谈。身份列表两层：第 1 层主身·设备，第 2 层好友（好友的主身挂在好友下面，有授权才看得到）。切换表同构两层，标题改“切换”，手风琴折叠。",
-    "releasedAt": "2026-12-08T08:26:00+08:00",
-    "version": "1.6.63"
+    "notes": "1.6.64：修 1.6.63 实机 5 问。启动器图标 5 密度前景重生成（桌面恢复白圆两眼）。好友发信假死根因：调度器拦截 + pending 永不清，修快路绕调度器、clientId 清 pending、失败写 failed、发完不留堵。送达/已读状态（发送中/已发送/发送失败/已读）。好友窗藏按钮排、+ 号、麦克风、用量与顶部模型名，只走文本。",
+    "releasedAt": "2026-12-08T09:31:00+08:00",
+    "version": "1.6.64"
   }
 }
