@@ -1,13 +1,1 @@
-{
-  "app": "mos",
-  "latest": {
-    "build": 64,
-    "downloads": {
-      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.67/mos-1.6.67.apk"
-    },
-    "mandatory": false,
-    "notes": "1.6.67：收发状态缺失修法（R-UI4，收到即显示）+ 侧栏定稿（两层、组头、窗口层、不自动隐藏）+ 身份对齐兜底 + 协助窗固定单一。",
-    "releasedAt": "2026-12-08T13:40:00+08:00",
-    "version": "1.6.67"
-  }
-}
+{"app":"mos","latest":{"build":65,"downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.68/mos-1.6.68.apk"},"mandatory":false,"notes":"1.6.68：回退后重做——身份两层折叠（我的/好友，手风琴只开一个）+ 初始化防线（云端有数据不初始化）+ 登录同步（云端为准）+ 好友三窗口（本人/授权/协助）+ 更新弹窗标题 mos + 派发窗不算好友 + 状态钩子兜底重读尾页 + 好友不走助手通道。","releasedAt":"2026-12-08T18:10:00+08:00","version":"1.6.68"}}
