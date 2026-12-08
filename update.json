@@ -1,13 +1,13 @@
 {
   "app": "mos",
   "latest": {
-    "build": 59,
+    "build": 60,
     "downloads": {
-      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.62/mos-1.6.62-kak.apk"
+      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.63/mos-1.6.63-kak.apk"
     },
     "mandatory": false,
-    "notes": "1.6.62：彻底落地 IM。凭证自动下发（默认 Funnel 地址，登后自动取 token）；连接建好友（IM 连上自动建 lulu 好友/窗口，双链路）。测试：5 个 IM 文件 100 过，关联 32 过，analyze 无 error/warning；分区 57 lanes，双机 19.4 分钟。边角：无障碍 label 改 mos 手机控制，恢复白色笑脸图标。",
-    "releasedAt": "2026-12-08T07:10:00+08:00",
-    "version": "1.6.62"
+    "notes": "1.6.63：彻底闭环基础 IM 基建。图标：自适应图标前景换成带眼睛的白笑脸（修复 1.6.62 空白图标）。窗口分离：好友窗只显示不回话（lulu 消息放左边），派发窗主身回话，两窗不再混成三方会谈。身份列表两层：第 1 层主身·设备，第 2 层好友（好友的主身挂在好友下面，有授权才看得到）。切换表同构两层，标题改“切换”，手风琴折叠。",
+    "releasedAt": "2026-12-08T08:26:00+08:00",
+    "version": "1.6.63"
   }
 }
