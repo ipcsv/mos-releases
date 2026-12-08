@@ -1,13 +1,13 @@
 {
   "app": "mos",
   "latest": {
-    "build": 63,
+    "build": 64,
     "downloads": {
-      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.66/mos-1.6.66-kak.apk"
+      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.67/mos-1.6.67.apk"
     },
     "mandatory": false,
-    "notes": "1.6.66：新图标（Grok Bot 风黑底白球两圆点眼，10 密度重生成）。好友窗发送卡死根因：已发消息没进窗口快照、提交串行链一卡就堵；修发完立即显示、提交 5 秒超时、补发送链日志。IM 目标区分 target（wang 好友窗 / mos 派给主身），缺字段走老路由。占位文案改为“输入消息与好友聊天”。",
-    "releasedAt": "2026-12-08T11:14:40+08:00",
-    "version": "1.6.66"
+    "notes": "1.6.67：收发状态缺失修法（R-UI4，收到即显示）+ 侧栏定稿（两层、组头、窗口层、不自动隐藏）+ 身份对齐兜底 + 协助窗固定单一。",
+    "releasedAt": "2026-12-08T13:40:00+08:00",
+    "version": "1.6.67"
   }
 }
