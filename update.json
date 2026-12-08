@@ -1,13 +1,13 @@
 {
   "app": "mos",
   "latest": {
-    "build": 61,
+    "build": 63,
     "downloads": {
-      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.64/mos-1.6.64-kak.apk"
+      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.66/mos-1.6.66-kak.apk"
     },
     "mandatory": false,
-    "notes": "1.6.64：修 1.6.63 实机 5 问。启动器图标 5 密度前景重生成（桌面恢复白圆两眼）。好友发信假死根因：调度器拦截 + pending 永不清，修快路绕调度器、clientId 清 pending、失败写 failed、发完不留堵。送达/已读状态（发送中/已发送/发送失败/已读）。好友窗藏按钮排、+ 号、麦克风、用量与顶部模型名，只走文本。",
-    "releasedAt": "2026-12-08T09:31:00+08:00",
-    "version": "1.6.64"
+    "notes": "1.6.66：新图标（Grok Bot 风黑底白球两圆点眼，10 密度重生成）。好友窗发送卡死根因：已发消息没进窗口快照、提交串行链一卡就堵；修发完立即显示、提交 5 秒超时、补发送链日志。IM 目标区分 target（wang 好友窗 / mos 派给主身），缺字段走老路由。占位文案改为“输入消息与好友聊天”。",
+    "releasedAt": "2026-12-08T11:14:40+08:00",
+    "version": "1.6.66"
   }
 }
