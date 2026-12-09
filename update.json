@@ -1,13 +1,13 @@
 {
     "app": "mos",
     "latest": {
-        "build": 72,
+        "build": 73,
         "downloads": {
-            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.75/mos-1.6.75.apk"
+            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.76/mos-1.6.76.apk"
         },
         "mandatory": false,
-        "notes": "1.6.75：身份收尾。协助窗主身回话标 mos 不标 lulu；bot 名字取自各自的主身记忆；调度者在右边、bot 在左边；身份、标签、位置不再重叠；主身不暴露内部错误、不叫错人。",
-        "releasedAt": "2026-12-09T23:02:12+08:00",
-        "version": "1.6.75"
+        "notes": "1.6.76：身份肃清与记忆隔离。本地回话路也盖 mos 身份；说话人身份分清老王与 lulu；分身记录改名 mos，提示词按三身份重写；对方 bot 显示名取自 lulu 记忆；思考不再单独成气泡；分身记忆写路径代码级封死。",
+        "releasedAt": "2026-12-10T03:36:00+08:00",
+        "version": "1.6.76"
     }
 }
