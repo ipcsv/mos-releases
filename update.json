@@ -1,13 +1,13 @@
 {
     "app": "mos",
     "latest": {
-        "build": 74,
+        "build": 73,
         "downloads": {
-            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.77/mos-1.6.77.apk"
+            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.76/mos-1.6.76.apk"
         },
         "mandatory": false,
-        "notes": "1.6.77：本地路说话人明示。本地正常生成路提示词明写当前说话人（老王/主人、lulu），与 IM 路对齐；人设不动。",
-        "releasedAt": "2026-12-10T06:17:00+08:00",
-        "version": "1.6.77"
+        "notes": "1.6.76：身份肃清与记忆隔离。本地回话路也盖 mos 身份；说话人身份分清老王与 lulu；分身记录改名 mos，提示词按三身份重写；对方 bot 显示名取自 lulu 记忆；思考不再单独成气泡；分身记忆写路径代码级封死。",
+        "releasedAt": "2026-12-10T03:36:00+08:00",
+        "version": "1.6.76"
     }
 }
