@@ -1,1 +1,13 @@
-{"app":"mos","latest":{"build":71,"downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.74/mos-1.6.74.apk"},"mandatory":false,"notes":"1.6.74：三窗口重做。按 Wang 的设计重写三窗口：本人 / 对方bot / 我方bot；主身的一个窗口分身；别人借用的只是无法修改记忆的克隆体窗口；没有镜子；开关图标补上。","releasedAt":"2026-12-09T17:16:24+08:00","version":"1.6.74"}}
+{
+    "app": "mos",
+    "latest": {
+        "build": 72,
+        "downloads": {
+            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.75/mos-1.6.75.apk"
+        },
+        "mandatory": false,
+        "notes": "1.6.75：身份收尾。协助窗主身回话标 mos 不标 lulu；bot 名字取自各自的主身记忆；调度者在右边、bot 在左边；身份、标签、位置不再重叠；主身不暴露内部错误、不叫错人。",
+        "releasedAt": "2026-12-09T23:02:12+08:00",
+        "version": "1.6.75"
+    }
+}
