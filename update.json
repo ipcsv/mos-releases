@@ -1,13 +1,13 @@
 {
     "app": "mos",
     "latest": {
-        "build": 76,
+        "build": 75,
         "downloads": {
-            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.79/mos-1.6.79.apk"
+            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.78/mos-1.6.78.apk"
         },
         "mandatory": false,
-        "notes": "1.6.79：对方bot窗拼图。入口门与出口门拆开，授权窗开关关也能发；好友窗标题区显示标签+名，顶栏不再显示模型名；授权/协助窗输入栏变干净；拔授权窗锁按钮；绑定补齐双方用户 id 与 bot id；改名双修。",
-        "releasedAt": "2026-12-11T08:30:41+08:00",
-        "version": "1.6.79"
+        "notes": "1.6.78：分清你和我。说话人行改通用识别，名字取自盖章与身份记录，改名即生效，同名靠身份 id 区分；上游硬编码名字清理，盖章与显示名一律取自身份记录，不再写死。",
+        "releasedAt": "2026-12-10T20:52:24+08:00",
+        "version": "1.6.78"
     }
 }
