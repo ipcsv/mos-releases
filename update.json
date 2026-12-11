@@ -1,13 +1,13 @@
 {
     "app": "mos",
     "latest": {
-        "build": 78,
+        "build": 79,
         "downloads": {
-            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.81/mos-1.6.81.apk"
+            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.82/mos-1.6.82.apk"
         },
         "mandatory": false,
-        "notes": "1.6.81：授权窗双向闭合。入向判据改从库读，不再受切后台释放缓存影响；回向镜像回话补推回 kk；窗口 debug 记进 MosErrorLog，备份可见。",
-        "releasedAt": "2026-12-11T19:50:57+08:00",
-        "version": "1.6.81"
+        "notes": "1.6.82：我方bot调度协调员克隆对齐 + 锁头状态灯。协助窗分身照主身克隆对齐能力，协调员结果推回 kk，写封堵住旁路；侧栏标签旁状态灯红关/绿开/黄干活，锁关丢弃角标提示。最后的 IM 基建。",
+        "releasedAt": "2026-12-12T00:46:15+08:00",
+        "version": "1.6.82"
     }
 }
