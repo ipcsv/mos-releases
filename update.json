@@ -1,13 +1,13 @@
 {
     "app": "mos",
     "latest": {
-        "build": 75,
+        "build": 77,
         "downloads": {
-            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.78/mos-1.6.78.apk"
+            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.80/mos-1.6.80.apk"
         },
         "mandatory": false,
-        "notes": "1.6.78：分清你和我。说话人行改通用识别，名字取自盖章与身份记录，改名即生效，同名靠身份 id 区分；上游硬编码名字清理，盖章与显示名一律取自身份记录，不再写死。",
-        "releasedAt": "2026-12-10T20:52:24+08:00",
-        "version": "1.6.78"
+        "notes": "1.6.80：重做——恢复协助窗与显示刷新。干净栏只留本人窗与授权窗，协助窗恢复完整输入栏与独立窗口配置；分身模型为 NULL 时从主身抄，永不覆盖；显示刷新补接收路日志；本人窗盖章补齐。",
+        "releasedAt": "2026-12-11T12:42:06+08:00",
+        "version": "1.6.80"
     }
 }
