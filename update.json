@@ -1,13 +1,13 @@
 {
     "app": "mos",
     "latest": {
-        "build": 77,
+        "build": 78,
         "downloads": {
-            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.80/mos-1.6.80.apk"
+            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.81/mos-1.6.81.apk"
         },
         "mandatory": false,
-        "notes": "1.6.80：重做——恢复协助窗与显示刷新。干净栏只留本人窗与授权窗，协助窗恢复完整输入栏与独立窗口配置；分身模型为 NULL 时从主身抄，永不覆盖；显示刷新补接收路日志；本人窗盖章补齐。",
-        "releasedAt": "2026-12-11T12:42:06+08:00",
-        "version": "1.6.80"
+        "notes": "1.6.81：授权窗双向闭合。入向判据改从库读，不再受切后台释放缓存影响；回向镜像回话补推回 kk；窗口 debug 记进 MosErrorLog，备份可见。",
+        "releasedAt": "2026-12-11T19:50:57+08:00",
+        "version": "1.6.81"
     }
 }
