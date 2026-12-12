@@ -1,13 +1,13 @@
 {
     "app": "mos",
     "latest": {
-        "build": 81,
+        "build": 82,
         "downloads": {
-            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.84/mos-1.6.84.apk"
+            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.85/mos-1.6.85.apk"
         },
         "mandatory": false,
-        "notes": "1.6.84：调度五修——假派校验、注入保数字、单份汇报、口径 visible_total、状态灯三态对齐。",
-        "releasedAt": "2026-12-12T08:00:57+08:00",
-        "version": "1.6.84"
+        "notes": "1.6.85：固件时代第一版——组装地基、堵三处泄漏、左脑直读、seams 薄转发、guard 基线定死 17。",
+        "releasedAt": "2026-12-12T10:59:41+08:00",
+        "version": "1.6.85"
     }
 }
