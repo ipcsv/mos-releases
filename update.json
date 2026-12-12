@@ -1,13 +1,13 @@
 {
     "app": "mos",
     "latest": {
-        "build": 85,
+        "build": 86,
         "downloads": {
-            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.88/mos-1.6.88.apk"
+            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.89/mos-1.6.89.apk"
         },
         "mandatory": false,
-        "notes": "1.6.88：无感创建切换、克隆视角、落盘强制口径、本人窗不挂状态、自办宣称校验、压缩权重。",
-        "releasedAt": "2026-12-12T21:13:27+08:00",
-        "version": "1.6.88"
+        "notes": "1.6.89：落盘回报系统生成、称呼取身份标签、右脑隔离、自动开窗、条数水位、发送卡死修复。",
+        "releasedAt": "2026-12-13T00:03:55+08:00",
+        "version": "1.6.89"
     }
 }
