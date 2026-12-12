@@ -1,13 +1,13 @@
 {
     "app": "mos",
     "latest": {
-        "build": 86,
+        "build": 87,
         "downloads": {
-            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.89/mos-1.6.89.apk"
+            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.90/mos-1.6.90.apk"
         },
         "mandatory": false,
-        "notes": "1.6.89：落盘回报系统生成、称呼取身份标签、右脑隔离、自动开窗、条数水位、发送卡死修复。",
-        "releasedAt": "2026-12-13T00:03:55+08:00",
-        "version": "1.6.89"
+        "notes": "1.6.90：信道盖章 fail-closed、assist 话题子窗、称呼取当前消息身份标签、落盘首报带系统清单。",
+        "releasedAt": "2026-12-13T01:42:59+08:00",
+        "version": "1.6.90"
     }
 }
