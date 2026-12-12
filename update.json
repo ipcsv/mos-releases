@@ -1,13 +1,13 @@
 {
     "app": "mos",
     "latest": {
-        "build": 87,
+        "build": 88,
         "downloads": {
-            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.90/mos-1.6.90.apk"
+            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.91/mos-1.6.91.apk"
         },
         "mandatory": false,
-        "notes": "1.6.90：信道盖章 fail-closed、assist 话题子窗、称呼取当前消息身份标签、落盘首报带系统清单。",
-        "releasedAt": "2026-12-13T01:42:59+08:00",
-        "version": "1.6.90"
+        "notes": "1.6.91：窗口状态行+开窗可见切换、话题匹配去通用片段、显式记忆系统捕获回执、空输出重试兜底。",
+        "releasedAt": "2026-12-13T03:25:24+08:00",
+        "version": "1.6.91"
     }
 }
