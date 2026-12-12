@@ -1,13 +1,13 @@
 {
     "app": "mos",
     "latest": {
-        "build": 88,
+        "build": 89,
         "downloads": {
-            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.91/mos-1.6.91.apk"
+            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.92/mos-1.6.92.apk"
         },
         "mandatory": false,
-        "notes": "1.6.91：窗口状态行+开窗可见切换、话题匹配去通用片段、显式记忆系统捕获回执、空输出重试兜底。",
-        "releasedAt": "2026-12-13T03:25:24+08:00",
-        "version": "1.6.91"
+        "notes": "1.6.92\uff1a\u6d3b\u8dc3\u5b50\u7a97\u7c98\u6027\u8def\u7531\u3001\u5143\u95ee\u9898\u4e0d\u5f00\u7a97\u3001\u5f15\u7528\u6539\u7eaf\u6587\u672c\u8bb0\u5fc6#id\u3001\u72b6\u6001\u884c\u8865\u5f53\u524d\u7a97\u4e0e\u6d3b\u8dc3\u5b50\u7a97\u3002",
+        "releasedAt": "2026-12-13T06:32:52+08:00",
+        "version": "1.6.92"
     }
 }
