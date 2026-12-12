@@ -1,13 +1,13 @@
 {
     "app": "mos",
     "latest": {
-        "build": 80,
+        "build": 81,
         "downloads": {
-            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.83/mos-1.6.83.apk"
+            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.84/mos-1.6.84.apk"
         },
         "mandatory": false,
-        "notes": "1.6.83：统一处理七项——查错库堵死、三方可见、身份认知注入、调度状态可见、内部通知不漏窗、撞车镜像治本、右脑写入最小版。",
-        "releasedAt": "2026-12-12T04:01:16+08:00",
-        "version": "1.6.83"
+        "notes": "1.6.84：调度五修——假派校验、注入保数字、单份汇报、口径 visible_total、状态灯三态对齐。",
+        "releasedAt": "2026-12-12T08:00:57+08:00",
+        "version": "1.6.84"
     }
 }
