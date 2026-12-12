@@ -1,13 +1,13 @@
 {
     "app": "mos",
     "latest": {
-        "build": 83,
+        "build": 84,
         "downloads": {
-            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.86/mos-1.6.86.apk"
+            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.87/mos-1.6.87.apk"
         },
         "mandatory": false,
-        "notes": "1.6.86：固件时代第二版——身份行、write_file 真下放、去重、每窗预算重置、配置热加带回滚。",
-        "releasedAt": "2026-12-12T12:27:59+08:00",
-        "version": "1.6.86"
+        "notes": "1.6.87：压缩沉淀与快照——组装段内压缩、增量摘要写右脑、快照水位校验、协调员落盘清单。",
+        "releasedAt": "2026-12-12T13:49:45+08:00",
+        "version": "1.6.87"
     }
 }
