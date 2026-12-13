@@ -1,0 +1,19 @@
+{
+  "checksum": "32ab0ce0",
+  "content": {
+    "assist_max_chars": 6000,
+    "assist_max_entries": 50,
+    "compaction_entry_weight_floor": 120
+  },
+  "id": "fw-1",
+  "injection_points": [
+    "pipeline.assembly",
+    "pipeline.sedimentation"
+  ],
+  "kind": "config",
+  "permissions": [
+    "config.budget"
+  ],
+  "signature": "9af17bb23eaf716db67ab109826fa018ce50ee3ea66a41f125c548324fdeaa9cccdf81c2d73c2aef3b9d18d2adfdcc2d09eb1606c72c498324e4299b9df5da06",
+  "version": 1
+}

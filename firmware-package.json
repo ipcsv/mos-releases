@@ -1,11 +1,11 @@
 {
-  "checksum": "32ab0ce0",
+  "checksum": "627c9235",
   "content": {
-    "assist_max_chars": 6000,
+    "assist_max_chars": 6500,
     "assist_max_entries": 50,
     "compaction_entry_weight_floor": 120
   },
-  "id": "fw-1",
+  "id": "fw-2",
   "injection_points": [
     "pipeline.assembly",
     "pipeline.sedimentation"
@@ -14,6 +14,6 @@
   "permissions": [
     "config.budget"
   ],
-  "signature": "9af17bb23eaf716db67ab109826fa018ce50ee3ea66a41f125c548324fdeaa9cccdf81c2d73c2aef3b9d18d2adfdcc2d09eb1606c72c498324e4299b9df5da06",
-  "version": 1
+  "signature": "a9d90698f0e07dbf757d9860b817b457984c0aa54344e6f687d1ebb2575f40d4d1612dc3969a150f808f7c00edc61cba11e201bbdb7448afd72558e61dd9a40d",
+  "version": 2
 }
