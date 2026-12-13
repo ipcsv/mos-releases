@@ -1,13 +1,13 @@
 {
     "app": "mos",
     "latest": {
-        "build": 92,
+        "build": 93,
         "downloads": {
-            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.95/mos-1.6.95.apk"
+            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.96/mos-1.6.96.apk"
         },
         "mandatory": false,
-        "notes": "1.6.95：草稿改道 rebind 不堵文本框、云端有数据不初始化、协助窗模型显示不显—、三连发单推、链接/图片气泡点击不折叠。",
-        "releasedAt": "2026-12-13T12:46:27+08:00",
-        "version": "1.6.95"
+        "notes": "1.6.96：侧栏左侧点击不收起、出站绑turn投递账不掉回复、派发单飞系统记号、右脑单一写者。",
+        "releasedAt": "2026-12-13T15:16:34+08:00",
+        "version": "1.6.96"
     }
 }
