@@ -1,13 +1,13 @@
 {
     "app": "mos",
     "latest": {
-        "build": 97,
+        "build": 98,
         "downloads": {
-            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.100/mos-1.6.100.apk"
+            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.101/mos-1.6.101.apk"
         },
         "mandatory": false,
-        "notes": "1.6.100：假派系统直派补派、首报不丢、文件链接可开、侧栏顶层直接我的、顶栏头像切窗跟随、自由展开。",
-        "releasedAt": "2026-12-14T00:01:09+08:00",
-        "version": "1.6.100"
+        "notes": "1.6.101：固化包通道接通（签名+水位+回滚），调参不再发版；设置页可见固件包水位并可一键回滚。",
+        "releasedAt": "2026-12-14T02:22:07+08:00",
+        "version": "1.6.101"
     }
 }
