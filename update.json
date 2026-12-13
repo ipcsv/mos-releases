@@ -1,13 +1,13 @@
 {
     "app": "mos",
     "latest": {
-        "build": 94,
+        "build": 95,
         "downloads": {
-            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.97/mos-1.6.97.apk"
+            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.98/mos-1.6.98.apk"
         },
         "mandatory": false,
-        "notes": "1.6.97：出站四件不掉回复不外泄、侧栏单展开、对方头像服务端拉取共用一份。",
-        "releasedAt": "2026-12-13T16:39:06+08:00",
-        "version": "1.6.97"
+        "notes": "1.6.98：假派账本判据不再误报重派、头像方形不扁顶栏与全局统一、展开上限两个。",
+        "releasedAt": "2026-12-13T17:42:53+08:00",
+        "version": "1.6.98"
     }
 }
