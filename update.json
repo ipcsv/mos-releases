@@ -1,13 +1,13 @@
 {
     "app": "mos",
     "latest": {
-        "build": 91,
+        "build": 92,
         "downloads": {
-            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.94/mos-1.6.94.apk"
+            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.95/mos-1.6.95.apk"
         },
         "mandatory": false,
-        "notes": "1.6.94 收尾：我方bot没模型选主身仅一次、子窗跟随主窗模型、文件原生贴出、身份口径、首报带数值、debug导出改mos_backup带固件水位与钩子占位。",
-        "releasedAt": "2026-12-13T11:12:43+08:00",
-        "version": "1.6.94"
+        "notes": "1.6.95：草稿改道 rebind 不堵文本框、云端有数据不初始化、协助窗模型显示不显—、三连发单推、链接/图片气泡点击不折叠。",
+        "releasedAt": "2026-12-13T12:46:27+08:00",
+        "version": "1.6.95"
     }
 }
