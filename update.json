@@ -1,13 +1,13 @@
 {
     "app": "mos",
     "latest": {
-        "build": 95,
+        "build": 96,
         "downloads": {
-            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.98/mos-1.6.98.apk"
+            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.99/mos-1.6.99.apk"
         },
         "mandatory": false,
-        "notes": "1.6.98：假派账本判据不再误报重派、头像方形不扁顶栏与全局统一、展开上限两个。",
-        "releasedAt": "2026-12-13T17:42:53+08:00",
-        "version": "1.6.98"
+        "notes": "1.6.99：派发三道闸解耦首报不被吞追问报已有 id 新派不误判、全局展开账总共两个对话选择进账。",
+        "releasedAt": "2026-12-13T22:50:58+08:00",
+        "version": "1.6.99"
     }
 }
