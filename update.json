@@ -1,13 +1,13 @@
 {
     "app": "mos",
     "latest": {
-        "build": 90,
+        "build": 91,
         "downloads": {
-            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.93/mos-1.6.93.apk"
+            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.94/mos-1.6.94.apk"
         },
         "mandatory": false,
-        "notes": "1.6.93：导购切焦点（开窗/切话题焦点跳子窗接力，不借壳）、子窗折叠（钉主窗附属位置，点主窗进主窗展开子窗再点折叠）、重复汇报去重、标记双写去重。",
-        "releasedAt": "2026-12-13T08:14:39+08:00",
-        "version": "1.6.93"
+        "notes": "1.6.94 收尾：我方bot没模型选主身仅一次、子窗跟随主窗模型、文件原生贴出、身份口径、首报带数值、debug导出改mos_backup带固件水位与钩子占位。",
+        "releasedAt": "2026-12-13T11:12:43+08:00",
+        "version": "1.6.94"
     }
 }
