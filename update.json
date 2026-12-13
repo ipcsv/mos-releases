@@ -1,13 +1,13 @@
 {
     "app": "mos",
     "latest": {
-        "build": 93,
+        "build": 94,
         "downloads": {
-            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.96/mos-1.6.96.apk"
+            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.97/mos-1.6.97.apk"
         },
         "mandatory": false,
-        "notes": "1.6.96：侧栏左侧点击不收起、出站绑turn投递账不掉回复、派发单飞系统记号、右脑单一写者。",
-        "releasedAt": "2026-12-13T15:16:34+08:00",
-        "version": "1.6.96"
+        "notes": "1.6.97：出站四件不掉回复不外泄、侧栏单展开、对方头像服务端拉取共用一份。",
+        "releasedAt": "2026-12-13T16:39:06+08:00",
+        "version": "1.6.97"
     }
 }
