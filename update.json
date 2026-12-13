@@ -1,13 +1,13 @@
 {
     "app": "mos",
     "latest": {
-        "build": 96,
+        "build": 97,
         "downloads": {
-            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.99/mos-1.6.99.apk"
+            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.100/mos-1.6.100.apk"
         },
         "mandatory": false,
-        "notes": "1.6.99：派发三道闸解耦首报不被吞追问报已有 id 新派不误判、全局展开账总共两个对话选择进账。",
-        "releasedAt": "2026-12-13T22:50:58+08:00",
-        "version": "1.6.99"
+        "notes": "1.6.100：假派系统直派补派、首报不丢、文件链接可开、侧栏顶层直接我的、顶栏头像切窗跟随、自由展开。",
+        "releasedAt": "2026-12-14T00:01:09+08:00",
+        "version": "1.6.100"
     }
 }
