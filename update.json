@@ -1,13 +1,13 @@
 {
     "app": "mos",
     "latest": {
-        "build": 99,
+        "build": 100,
         "downloads": {
-            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.102/mos-1.6.102.apk"
+            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.103/mos-1.6.103.apk"
         },
         "mandatory": false,
-        "notes": "1.6.102：修双份三根——冷窗首轮不再双份+误报失败，派发确认一份+首报一份，假派诱导标注不丢。",
-        "releasedAt": "2026-12-14T03:47:23+08:00",
-        "version": "1.6.102"
+        "notes": "1.6.103：协助窗不再串话答身份四问（历史去首锚点）；问版本号/固件水位直接答真值。",
+        "releasedAt": "2026-12-14T04:54:15+08:00",
+        "version": "1.6.103"
     }
 }
