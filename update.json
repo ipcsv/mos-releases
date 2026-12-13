@@ -1,13 +1,13 @@
 {
     "app": "mos",
     "latest": {
-        "build": 100,
+        "build": 101,
         "downloads": {
-            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.103/mos-1.6.103.apk"
+            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.104/mos-1.6.104.apk"
         },
         "mandatory": false,
-        "notes": "1.6.103：协助窗不再串话答身份四问（历史去首锚点）；问版本号/固件水位直接答真值。",
-        "releasedAt": "2026-12-14T04:54:15+08:00",
-        "version": "1.6.103"
+        "notes": "1.6.104：系统直答（版本/追问）在协助窗落气泡，手机看得到；版本直答只写真值；协调员 write_file 真进工具集；失败首报如实报，不编完成。",
+        "releasedAt": "2026-12-14T06:34:17+08:00",
+        "version": "1.6.104"
     }
 }
