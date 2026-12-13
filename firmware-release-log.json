@@ -1,0 +1,14 @@
+[
+  {
+    "id": "fw-1",
+    "version": 1,
+    "kind": "config",
+    "content": {
+      "assist_max_entries": 50,
+      "assist_max_chars": 6000,
+      "compaction_entry_weight_floor": 120
+    },
+    "sha256": "c8bcc590d25fd9b913d3a51ed77d282820a181ef80f7c0f6e94aa442c8a11cba",
+    "published_at": "2026-12-13T18:18:00.068749+00:00"
+  }
+]
