@@ -1,13 +1,13 @@
 {
     "app": "mos",
     "latest": {
-        "build": 109,
+        "build": 110,
         "downloads": {
-            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.112/mos-1.6.112.apk"
+            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.113/mos-1.6.113.apk"
         },
         "mandatory": false,
-        "notes": "1.6.112：我方bot模型切换修复——协助窗聊天模型无条件写会话层，不再被 pinned 种子盖住；子窗改写根主窗并同步全部子窗跟随；面板读新鲜会话即时刷新；协助窗不给 inherit。fw-11 水位11（26字段同 fw-10）。",
-        "releasedAt": "2026-12-14T19:04:02.234821+08:00",
-        "version": "1.6.112"
+        "notes": "1.6.113：⑧商店本地面——卡片核/注册表/三页签、侧载程序卡、入库mos感知接管、kk审核队列本地面、cf目录客户端面。fw-11 水位11。",
+        "releasedAt": "2026-12-15T07:15:26.552889+08:00",
+        "version": "1.6.113"
     }
 }
