@@ -2,7 +2,7 @@
   "checksum": "f8698cdc",
   "content": {
     "assist_history_recent_rounds": 3,
-    "assist_max_chars": 6501,
+    "assist_max_chars": 6500,
     "assist_max_entries": 50,
     "compaction_entry_weight_floor": 120,
     "history_title_max_chars": 40,
