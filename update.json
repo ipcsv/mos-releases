@@ -1,13 +1,13 @@
 {
     "app": "mos",
     "latest": {
-        "build": 108,
+        "build": 109,
         "downloads": {
-            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.111/mos-1.6.111.apk"
+            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.112/mos-1.6.112.apk"
         },
         "mandatory": false,
-        "notes": "1.6.111：右脑显式捕获排除疑问句（问已记内容不再误写污染右脑，引号内疑问照常捕获）；回主窗/进子窗感知句不双份（切换轮剥模型感知复读句，实质回复保留）。fw-10 水位10（26字段同 fw-9）。",
-        "releasedAt": "2026-12-14T17:44:46.997291+08:00",
-        "version": "1.6.111"
+        "notes": "1.6.112：我方bot模型切换修复——协助窗聊天模型无条件写会话层，不再被 pinned 种子盖住；子窗改写根主窗并同步全部子窗跟随；面板读新鲜会话即时刷新；协助窗不给 inherit。fw-11 水位11（26字段同 fw-10）。",
+        "releasedAt": "2026-12-14T19:04:02.234821+08:00",
+        "version": "1.6.112"
     }
 }
