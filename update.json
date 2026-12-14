@@ -1,13 +1,13 @@
 {
     "app": "mos",
     "latest": {
-        "build": 107,
+        "build": 108,
         "downloads": {
-            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.110/mos-1.6.110.apk"
+            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.111/mos-1.6.111.apk"
         },
         "mandatory": false,
-        "notes": "1.6.110：清数据/首启后 history 旧账回放残留修复——基线未建时首份 history 只推进 last_seen 并置基线标记、不投递旧账；存量与断线补投不误吞。fw-9 水位9（26字段同 fw-8）。",
-        "releasedAt": "2026-12-14T16:34:21.490884+08:00",
-        "version": "1.6.110"
+        "notes": "1.6.111：右脑显式捕获排除疑问句（问已记内容不再误写污染右脑，引号内疑问照常捕获）；回主窗/进子窗感知句不双份（切换轮剥模型感知复读句，实质回复保留）。fw-10 水位10（26字段同 fw-9）。",
+        "releasedAt": "2026-12-14T17:44:46.997291+08:00",
+        "version": "1.6.111"
     }
 }
