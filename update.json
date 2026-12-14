@@ -1,13 +1,13 @@
 {
     "app": "mos",
     "latest": {
-        "build": 105,
+        "build": 106,
         "downloads": {
-            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.108/mos-1.6.108.apk"
+            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.109/mos-1.6.109.apk"
         },
         "mandatory": false,
-        "notes": "1.6.108：子窗入册（注册表快照含子窗 parent/topic/active，创建/切入/回主窗/启动/导出刷新，存量补登记）+进/回子窗系统感知句（系统气泡落本地推 kk 一份，切换轮剥模型切不了句）。fw-7 水位7。",
-        "releasedAt": "2026-12-14T14:55:20.029578+08:00",
-        "version": "1.6.108"
+        "notes": "1.6.109：派发确认本地恰一份（出站改写只更新原气泡，不另落标注气泡，本地与 kk 一致）+显式记右脑真落存储（捕获扩围「把X记进本窗右脑」句式、写后读回核验、短句系统直答回执、失败如实报没记成）。fw-8 水位8。",
+        "releasedAt": "2026-12-14T15:49:32.049538+08:00",
+        "version": "1.6.109"
     }
 }
