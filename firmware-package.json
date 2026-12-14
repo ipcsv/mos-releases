@@ -1,15 +1,34 @@
 {
-  "checksum": "f8698cdc",
+  "checksum": "a33440d7",
   "content": {
+    "assembly_version_info_timeout_seconds": 2,
     "assist_history_recent_rounds": 3,
     "assist_max_chars": 6500,
     "assist_max_entries": 50,
     "compaction_entry_weight_floor": 120,
+    "compaction_keep_recent": 6,
+    "compaction_target_percent": 60,
+    "compaction_trigger_percent": 80,
+    "coordinator_dispatch_stagger_seconds": 5,
+    "coordinator_running_check_seconds": 120,
+    "coordinator_task_timeout_minutes": 9,
+    "direct_reply_retry_timeout_seconds": 30,
+    "direct_reply_wait_timeout_seconds": 120,
     "history_title_max_chars": 40,
     "history_token_cap": 30000,
-    "history_token_cap_keep_recent": 10
+    "history_token_cap_keep_recent": 10,
+    "im_ping_interval_seconds": 30,
+    "im_post_timeout_seconds": 10,
+    "im_reconnect_initial_seconds": 5,
+    "im_reconnect_max_seconds": 60,
+    "model_retry_max_retries": 3,
+    "right_brain_max_entries_per_window": 500,
+    "right_brain_read_limit": 50,
+    "tool_output_inline_max_chars": 2000,
+    "tool_output_retrieval_limit": 20,
+    "tool_output_summary_max_chars": 1200
   },
-  "id": "fw-4",
+  "id": "fw-5",
   "injection_points": [
     "pipeline.assembly",
     "pipeline.sedimentation"
@@ -18,6 +37,6 @@
   "permissions": [
     "config.budget"
   ],
-  "signature": "942bd0f34c1d23dae0923c3bb3cea456510df997ab83befe4082d475aedca30e0aa040a5c90289d2837ae4422024d5a8e96657e0bcb707def43cb04008245907",
-  "version": 4
+  "signature": "ed8b5d55e53ad4fa1036375e1065602ec01512beb63b9ce7b54d4e4783c2a60e64117985fa7a77834e7375483b2ad21b192a1dbdc363d2d0b789d00049b7150a",
+  "version": 5
 }

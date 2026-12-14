@@ -1,11 +1,15 @@
 {
-  "checksum": "32ab0ce0",
+  "checksum": "f8698cdc",
   "content": {
-    "assist_max_chars": 6000,
+    "assist_history_recent_rounds": 3,
+    "assist_max_chars": 6500,
     "assist_max_entries": 50,
-    "compaction_entry_weight_floor": 120
+    "compaction_entry_weight_floor": 120,
+    "history_title_max_chars": 40,
+    "history_token_cap": 30000,
+    "history_token_cap_keep_recent": 10
   },
-  "id": "fw-1",
+  "id": "fw-4",
   "injection_points": [
     "pipeline.assembly",
     "pipeline.sedimentation"
@@ -14,6 +18,6 @@
   "permissions": [
     "config.budget"
   ],
-  "signature": "9af17bb23eaf716db67ab109826fa018ce50ee3ea66a41f125c548324fdeaa9cccdf81c2d73c2aef3b9d18d2adfdcc2d09eb1606c72c498324e4299b9df5da06",
-  "version": 1
+  "signature": "942bd0f34c1d23dae0923c3bb3cea456510df997ab83befe4082d475aedca30e0aa040a5c90289d2837ae4422024d5a8e96657e0bcb707def43cb04008245907",
+  "version": 4
 }
