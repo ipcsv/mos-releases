@@ -203,5 +203,40 @@
     },
     "sha256": "d7d0fa8d9de411df0ef5fea34d25553b0e78f3aa7854a0a4cb3e98dd45201b2c",
     "published_at": "2026-12-14T09:16:44.983626+00:00"
+  },
+  {
+    "id": "fw-11",
+    "version": 11,
+    "kind": "config",
+    "content": {
+      "assembly_version_info_timeout_seconds": 2,
+      "assist_history_recent_rounds": 3,
+      "assist_max_chars": 6500,
+      "assist_max_entries": 50,
+      "compaction_entry_weight_floor": 120,
+      "compaction_keep_recent": 6,
+      "compaction_target_percent": 60,
+      "compaction_trigger_percent": 80,
+      "coordinator_dispatch_stagger_seconds": 5,
+      "coordinator_running_check_seconds": 120,
+      "coordinator_task_timeout_minutes": 9,
+      "direct_reply_retry_timeout_seconds": 30,
+      "direct_reply_wait_timeout_seconds": 120,
+      "history_title_max_chars": 40,
+      "history_token_cap": 30000,
+      "history_token_cap_keep_recent": 10,
+      "im_ping_interval_seconds": 30,
+      "im_post_timeout_seconds": 10,
+      "im_reconnect_initial_seconds": 5,
+      "im_reconnect_max_seconds": 60,
+      "model_retry_max_retries": 3,
+      "right_brain_max_entries_per_window": 500,
+      "right_brain_read_limit": 50,
+      "tool_output_inline_max_chars": 2000,
+      "tool_output_retrieval_limit": 20,
+      "tool_output_summary_max_chars": 1200
+    },
+    "sha256": "26b6133642c78893ffec9b410263c7e795d25942939d6fdb03a67c87243b4d27",
+    "published_at": "2026-12-14T11:03:31.665710+00:00"
   }
 ]
