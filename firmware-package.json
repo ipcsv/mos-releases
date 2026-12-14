@@ -1,5 +1,5 @@
 {
-  "checksum": "b95893cb",
+  "checksum": "b14d53c1",
   "content": {
     "assembly_version_info_timeout_seconds": 2,
     "assist_history_recent_rounds": 3,
@@ -28,7 +28,7 @@
     "tool_output_retrieval_limit": 20,
     "tool_output_summary_max_chars": 1200
   },
-  "id": "fw-7",
+  "id": "fw-8",
   "injection_points": [
     "pipeline.assembly",
     "pipeline.sedimentation"
@@ -37,6 +37,6 @@
   "permissions": [
     "config.budget"
   ],
-  "signature": "834ef9b0e0fa133225c9c2585f3eff569f21f8c65da15a0693f4548ba0341e192cbf960ab66c8d413a14c89ca5f6162b1c202e0aacc1d71ada855fbfd546b200",
-  "version": 7
+  "signature": "79966e7d5c554513ec7b6b14fe993b340541c2857b3e3ef1031a8d995e0c62292dd4a0ed440094fd5e4cbd909bd6821782e72305d72e68854fecd846876b3709",
+  "version": 8
 }
