@@ -1,13 +1,13 @@
 {
     "app": "mos",
     "latest": {
-        "build": 103,
+        "build": 104,
         "downloads": {
-            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.106/mos-1.6.106.apk"
+            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.107/mos-1.6.107.apk"
         },
         "mandatory": false,
-        "notes": "1.6.106：字段迁移第二批（超时/重连/重试/等待器/压缩/检索进固化包）+授权状态本地为真kk只记录+工具输出信封（大输出冷层摘要指针）+假派标注落本地+注册表登记三窗子窗。fw-5 水位5。",
-        "releasedAt": "2026-12-14T11:25:35.090082+08:00",
-        "version": "1.6.106"
+        "notes": "1.6.107：冷层信封入口扩围（协调员summary/落盘文件内容/协助窗工具大输出走信封，全文落本窗冷层archived、活跃条摘要+指针，检索两限取小）+版本位置合并问两答+身份轮不判假派。fw-6 水位6。",
+        "releasedAt": "2026-12-14T13:31:19.661143+08:00",
+        "version": "1.6.107"
     }
 }
