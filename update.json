@@ -1,13 +1,13 @@
 {
     "app": "mos",
     "latest": {
-        "build": 101,
+        "build": 102,
         "downloads": {
-            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.104/mos-1.6.104.apk"
+            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.105/mos-1.6.105.apk"
         },
         "mandatory": false,
-        "notes": "1.6.104：系统直答（版本/追问）在协助窗落气泡，手机看得到；版本直答只写真值；协调员 write_file 真进工具集；失败首报如实报，不编完成。",
-        "releasedAt": "2026-12-14T06:34:17+08:00",
-        "version": "1.6.104"
+        "notes": "1.6.105：知道自己在哪个窗（窗口位置真值行，问这是哪个窗直接答）；历史整形参数进固化包热更（fw-3 水位3）。",
+        "releasedAt": "2026-12-14T10:13:15+08:00",
+        "version": "1.6.105"
     }
 }
