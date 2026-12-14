@@ -1,13 +1,13 @@
 {
     "app": "mos",
     "latest": {
-        "build": 106,
+        "build": 107,
         "downloads": {
-            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.109/mos-1.6.109.apk"
+            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.110/mos-1.6.110.apk"
         },
         "mandatory": false,
-        "notes": "1.6.109：派发确认本地恰一份（出站改写只更新原气泡，不另落标注气泡，本地与 kk 一致）+显式记右脑真落存储（捕获扩围「把X记进本窗右脑」句式、写后读回核验、短句系统直答回执、失败如实报没记成）。fw-8 水位8。",
-        "releasedAt": "2026-12-14T15:49:32.049538+08:00",
-        "version": "1.6.109"
+        "notes": "1.6.110：清数据/首启后 history 旧账回放残留修复——基线未建时首份 history 只推进 last_seen 并置基线标记、不投递旧账；存量与断线补投不误吞。fw-9 水位9（26字段同 fw-8）。",
+        "releasedAt": "2026-12-14T16:34:21.490884+08:00",
+        "version": "1.6.110"
     }
 }
