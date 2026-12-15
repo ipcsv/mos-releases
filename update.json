@@ -1,13 +1,13 @@
 {
   "app": "mos",
   "latest": {
-    "build": 112,
+    "build": 113,
     "downloads": {
-      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.115/mos-1.6.115.apk"
+      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.116/mos-1.6.116.apk"
     },
     "mandatory": false,
-    "notes": "1.6.115：⑧商店修占位卡迁移清理、卡高收紧、负荷文案简洁。fw-11 水位11。",
-    "releasedAt": "2026-12-15T08:56:02.006777+08:00",
-    "version": "1.6.115"
+    "notes": "1.6.116：⑧商店卡名校验不能纯数字/占位，UI人话提示、打包认卡审核同拒、旧纯数字卡迁移清理。fw-11 水位11。",
+    "releasedAt": "2026-12-15T11:22:12.137916+08:00",
+    "version": "1.6.116"
   }
 }
