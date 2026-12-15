@@ -1,13 +1,13 @@
 {
   "app": "mos",
   "latest": {
-    "build": 111,
+    "build": 112,
     "downloads": {
-      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.114/mos-1.6.114.apk"
+      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.115/mos-1.6.115.apk"
     },
     "mandatory": false,
-    "notes": "1.6.114：⑧商店真机对齐demo2——三分类同高整行、彩色黑白卡、打开卡片编辑按钮整齐、入库mos接管只留停用、占位清掉。fw-11 水位11。",
-    "releasedAt": "2026-12-15T08:00:21.656781+08:00",
-    "version": "1.6.114"
+    "notes": "1.6.115：⑧商店修占位卡迁移清理、卡高收紧、负荷文案简洁。fw-11 水位11。",
+    "releasedAt": "2026-12-15T08:56:02.006777+08:00",
+    "version": "1.6.115"
   }
 }
