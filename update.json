@@ -1,13 +1,13 @@
 {
-    "app": "mos",
-    "latest": {
-        "build": 110,
-        "downloads": {
-            "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.113/mos-1.6.113.apk"
-        },
-        "mandatory": false,
-        "notes": "1.6.113：⑧商店本地面——卡片核/注册表/三页签、侧载程序卡、入库mos感知接管、kk审核队列本地面、cf目录客户端面。fw-11 水位11。",
-        "releasedAt": "2026-12-15T07:15:26.552889+08:00",
-        "version": "1.6.113"
-    }
+  "app": "mos",
+  "latest": {
+    "build": 111,
+    "downloads": {
+      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.114/mos-1.6.114.apk"
+    },
+    "mandatory": false,
+    "notes": "1.6.114：⑧商店真机对齐demo2——三分类同高整行、彩色黑白卡、打开卡片编辑按钮整齐、入库mos接管只留停用、占位清掉。fw-11 水位11。",
+    "releasedAt": "2026-12-15T08:00:21.656781+08:00",
+    "version": "1.6.114"
+  }
 }
