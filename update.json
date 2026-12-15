@@ -1,13 +1,13 @@
 {
   "app": "mos",
   "latest": {
-    "build": 114,
+    "build": 115,
     "downloads": {
-      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.117/mos-1.6.117.apk"
+      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.118/mos-1.6.118.apk"
     },
     "mandatory": false,
-    "notes": "1.6.117：⑧商店demo2对照补齐，直接设计交mos项目窗口、设计模型系统打标签、入库接管默认打开、轮播、固件/驱动/额度展示、侧载打开面、上架审核落账、cf目录。fw-11 水位11。",
-    "releasedAt": "2026-12-15T11:59:36.871566+08:00",
-    "version": "1.6.117"
+    "notes": "1.6.118：⑧映射按钮版按demo定版，三分类搜索筛选、说明收进帮助、打开卡片整页封面在上按钮两列、固件第一张卡默认启用、直接设计自动切项目窗口、侧载沙箱本地运行、副署公钥配入商店入库验签、晨间简报免费卡上架cf目录。长期免费不接支付。fw-11 水位11。",
+    "releasedAt": "2026-12-15T12:43:02.100434+08:00",
+    "version": "1.6.118"
   }
 }
