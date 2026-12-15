@@ -1,13 +1,13 @@
 {
   "app": "mos",
   "latest": {
-    "build": 120,
+    "build": 121,
     "downloads": {
-      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.123/mos-1.6.123.apk"
+      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.124/mos-1.6.124.apk"
     },
     "mandatory": false,
-    "notes": "1.6.123：自然问答拼接主窗（各窗最后问答右边问左边答、历史气泡淡色、标签系统小字回答上方不进气泡就大类名生活/工作、点标签弹窗问是否跳转取消确定）+主动记忆链路（决定偏好称呼规矩主动落本窗右脑、组装读回）。fw-11 水位11，⑧按住。",
-    "releasedAt": "2026-12-16T03:48:44.349860+08:00",
-    "version": "1.6.123"
+    "notes": "1.6.124：真机三修——自然问答拼接移入对话流废底部悬浮不重叠；主窗只落净化交付、没办完只报卡哪不转发内部结论；拼装注入 Asia/Shanghai 当下日期与时效纪律禁编造。fw-11 水位11，⑧按住。",
+    "releasedAt": "2026-12-16T05:26:32.110924+08:00",
+    "version": "1.6.124"
   }
 }
