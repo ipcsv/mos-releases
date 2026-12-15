@@ -1,13 +1,1 @@
-{
-  "app": "mos",
-  "latest": {
-    "build": 115,
-    "downloads": {
-      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.118/mos-1.6.118.apk"
-    },
-    "mandatory": false,
-    "notes": "1.6.118：⑧映射按钮版按demo定版，三分类搜索筛选、说明收进帮助、打开卡片整页封面在上按钮两列、固件第一张卡默认启用、直接设计自动切项目窗口、侧载沙箱本地运行、副署公钥配入商店入库验签、晨间简报免费卡上架cf目录。长期免费不接支付。fw-11 水位11。",
-    "releasedAt": "2026-12-15T12:43:02.100434+08:00",
-    "version": "1.6.118"
-  }
-}
+{"app":"mos","latest":{"version":"1.6.119","build":116,"mandatory":false,"releasedAt":"2026-12-15T13:20:21+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.119/mos-1.6.119.apk"},"notes":"1.6.119：⑧真机缺失补齐。固件卡在线更新升级真能点：拉fw-11验签、水位只升、坏包拒绝，水位0能拉回11；设置固件包旧回滚入口拆掉，误触不再退0。我的卡片真卡名显示（X热点不再露内部名），包原文不丢、负荷恢复。额度单启用口径、驱动只展示、固件三版切换说清不假装、侧载沙箱联网照声明拦截。长期免费不接支付。fw-11 水位11。"}}
