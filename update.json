@@ -1,13 +1,13 @@
 {
   "app": "mos",
   "latest": {
-    "build": 118,
+    "build": 119,
     "downloads": {
-      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.121/mos-1.6.121.apk"
+      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.122/mos-1.6.122.apk"
     },
     "mandatory": false,
-    "notes": "1.6.121：模型自觉大类分窗（规则表兜底、观望区、归错挪窗记住、跨类指针、隐私隔离、主窗直聊）、编号黑盒只报办成/卡哪/正在办、任务账本地持久+超时续办+自恢复、前台服务防杀、R8瘦身、更新镜像线路GH-Proxy→GhFast→GhProxy.net→官方CF兜底。⑧商店按住。fw-11 水位11。",
-    "releasedAt": "2026-12-15T15:44:59.868134+08:00",
-    "version": "1.6.121"
+    "notes": "1.6.122基建轮：三层窗口元数据（主窗/大类/项目+钩子指针+大类复用）、快照投影账持久化主窗第一屏焦点恢复、动态接力完整结果落账、70%膨胀冻结完整归档新窗交接（不压缩）、归档总目录锚点索引按日期、上下文只取命中段逐层扩大、过期/办结/观望攒满自动归档、全量备份与窗口备份对齐校验、主身自动整理销毁须授权不做删除按钮。固件规则下轮一步一步。⑧商店按住。fw-11 水位11。",
+    "releasedAt": "2026-12-16T01:59:32.421003+08:00",
+    "version": "1.6.122"
   }
 }
