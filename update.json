@@ -1,13 +1,13 @@
 {
   "app": "mos",
   "latest": {
-    "build": 125,
+    "build": 126,
     "downloads": {
-      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.128/mos-1.6.128.apk"
+      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.129/mos-1.6.129.apk"
     },
     "mandatory": false,
-    "notes": "1.6.128：搜索工具层升级——TinyFish/Keenable 预置只等填 key、key 黑盒安全存储、成功不被凭证门改判、工具集定死、一条确认气泡、失败带部分成果、归类每句重判。fw-11。",
-    "releasedAt": "2026-12-16T13:40:00+08:00",
-    "version": "1.6.128"
+    "notes": "1.6.129：交付落确认气泡所在窗、投影保留最近多对、标签跳转接 home 焦点、时效直答过时间门、小结过程句整删、You.com 免 key 搜索入链。fw-11。",
+    "releasedAt": "2026-12-16T14:51:42+08:00",
+    "version": "1.6.129"
   }
 }
