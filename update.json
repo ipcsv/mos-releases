@@ -1,13 +1,13 @@
 {
   "app": "mos",
   "latest": {
-    "build": 121,
+    "build": 122,
     "downloads": {
-      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.124/mos-1.6.124.apk"
+      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.125/mos-1.6.125.apk"
     },
     "mandatory": false,
-    "notes": "1.6.124：真机三修——自然问答拼接移入对话流废底部悬浮不重叠；主窗只落净化交付、没办完只报卡哪不转发内部结论；拼装注入 Asia/Shanghai 当下日期与时效纪律禁编造。fw-11 水位11，⑧按住。",
-    "releasedAt": "2026-12-16T05:26:32.110924+08:00",
-    "version": "1.6.124"
+    "notes": "1.6.125：黑盒/投影/时间三根治——协调员原文只进内部账、主窗只落系统最终交付、派活直答互斥；投影账单一真源同任务问答绑定旧账失效去重；时效无带日期来源不进交付。fw-11 水位11，⑧按住。",
+    "releasedAt": "2026-12-16T09:31:16.516979+08:00",
+    "version": "1.6.125"
   }
 }
