@@ -1,13 +1,1 @@
-{
-  "app": "mos",
-  "latest": {
-    "build": 132,
-    "downloads": {
-      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.135/mos-1.6.135.apk"
-    },
-    "mandatory": false,
-    "notes": "1.6.135：选设备/登录进度人话（正在连接 kk/恢复配置/进入）、配置恢复后台同步不挡进主窗、阻塞超时约9-10秒超时放行、失败人话点按重试、空配置不覆盖云端。fw-11。未吹哨。",
-    "releasedAt": "2026-12-17T05:13:56+08:00",
-    "version": "1.6.135"
-  }
-}
+{"app":"mos","latest":{"version":"1.6.136","build":133,"mandatory":false,"releasedAt":"2026-12-17T06:00:21+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.136/mos-1.6.136.apk"},"notes":"1.6.136：主窗实时拼（问即拼、交付即拼、显示钩子刷新、顺序成对去重、确认尾巴不拼不推）、睡死简单续办一轮（闲聊直答不误派、蓝屏直答步骤、重活真查、禁同prompt重发禁只确认）、推送黑盒净化补漏（工具预算/已查到足够/文件已写好整句剥）、分区画像（闲聊工作生活三大类、闲聊大窗、创作晋升、左脑既定随口右脑）、登录进度人话恢复不挡主窗。fw-11。"}}
