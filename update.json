@@ -1,13 +1,13 @@
 {
   "app": "mos",
   "latest": {
-    "build": 131,
+    "build": 132,
     "downloads": {
-      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.134/mos-1.6.134.apk"
+      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.135/mos-1.6.135.apk"
     },
     "mandatory": false,
-    "notes": "1.6.134：拔跳窗（焦点永远主窗）、分区关键词固件规则（工作/生活/技术）、登录只留kk、选设备去统一/独立模式只留选择和新建、推送黑盒净化修复。fw-11。未吹哨。",
-    "releasedAt": "2026-12-17T04:39:04+08:00",
-    "version": "1.6.134"
+    "notes": "1.6.135：选设备/登录进度人话（正在连接 kk/恢复配置/进入）、配置恢复后台同步不挡进主窗、阻塞超时约9-10秒超时放行、失败人话点按重试、空配置不覆盖云端。fw-11。未吹哨。",
+    "releasedAt": "2026-12-17T05:13:56+08:00",
+    "version": "1.6.135"
   }
 }
