@@ -1,13 +1,13 @@
 {
   "app": "mos",
   "latest": {
-    "build": 127,
+    "build": 128,
     "downloads": {
-      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.130/mos-1.6.130.apk"
+      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.131/mos-1.6.131.apk"
     },
     "mandatory": false,
-    "notes": "1.6.130：无感接力单一通道、主窗原生气泡拼接零标签零投影、话术按语境、状态动作加事、主身工具白名单、搜索顺序与 You.com 预置、本地 key 照 Agnes 同步。fw-11。",
-    "releasedAt": "2026-12-16T18:38:54+08:00",
-    "version": "1.6.130"
+    "notes": "1.6.131：主窗原生拼接时间顺序一条一条、焦点不跳、确认只一条、交付只取最终段、假失败尾巴根除、顶栏去内部词、搜索顺序 TinyFish-Keenable-You 第三没配忽略。fw-11。",
+    "releasedAt": "2026-12-16T20:08:36+08:00",
+    "version": "1.6.131"
   }
 }
