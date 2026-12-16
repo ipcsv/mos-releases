@@ -1,13 +1,13 @@
 {
   "app": "mos",
   "latest": {
-    "build": 124,
+    "build": 125,
     "downloads": {
-      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.127/mos-1.6.127.apk"
+      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.128/mos-1.6.128.apk"
     },
     "mandatory": false,
-    "notes": "1.6.127：黑盒只看结果——话术只剩自然确认、搜索默认源无关改抓兜底、投影读终态、下载线路问答面。fw-11。",
-    "releasedAt": "2026-12-16T12:31:50+08:00",
-    "version": "1.6.127"
+    "notes": "1.6.128：搜索工具层升级——TinyFish/Keenable 预置只等填 key、key 黑盒安全存储、成功不被凭证门改判、工具集定死、一条确认气泡、失败带部分成果、归类每句重判。fw-11。",
+    "releasedAt": "2026-12-16T13:40:00+08:00",
+    "version": "1.6.128"
   }
 }
