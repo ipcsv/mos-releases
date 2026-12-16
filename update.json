@@ -1,13 +1,13 @@
 {
   "app": "mos",
   "latest": {
-    "build": 126,
+    "build": 127,
     "downloads": {
-      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.129/mos-1.6.129.apk"
+      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.130/mos-1.6.130.apk"
     },
     "mandatory": false,
-    "notes": "1.6.129：交付落确认气泡所在窗、投影保留最近多对、标签跳转接 home 焦点、时效直答过时间门、小结过程句整删、You.com 免 key 搜索入链。fw-11。",
-    "releasedAt": "2026-12-16T14:51:42+08:00",
-    "version": "1.6.129"
+    "notes": "1.6.130：无感接力单一通道、主窗原生气泡拼接零标签零投影、话术按语境、状态动作加事、主身工具白名单、搜索顺序与 You.com 预置、本地 key 照 Agnes 同步。fw-11。",
+    "releasedAt": "2026-12-16T18:38:54+08:00",
+    "version": "1.6.130"
   }
 }
