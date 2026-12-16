@@ -1,13 +1,13 @@
 {
   "app": "mos",
   "latest": {
-    "build": 123,
+    "build": 124,
     "downloads": {
-      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.126/mos-1.6.126.apk"
+      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.127/mos-1.6.127.apk"
     },
     "mandatory": false,
-    "notes": "1.6.126：镜像优选——下载线路页进关于（开关/增删/拖拽/恢复预设/探活延迟速度），并行探活排序缓存30分钟、全失败降级手动顺序；更新与固件拉取走优选，官方最后、CF兜底，验签不变。fw-11 水位11，⑧按住。",
-    "releasedAt": "2026-12-16T11:38:35.782983+08:00",
-    "version": "1.6.126"
+    "notes": "1.6.127：黑盒只看结果——话术只剩自然确认、搜索默认源无关改抓兜底、投影读终态、下载线路问答面。fw-11。",
+    "releasedAt": "2026-12-16T12:31:50+08:00",
+    "version": "1.6.127"
   }
 }
