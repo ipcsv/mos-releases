@@ -1,13 +1,13 @@
 {
   "app": "mos",
   "latest": {
-    "build": 137,
+    "build": 136,
     "downloads": {
-      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.140/mos-1.6.140.apk"
+      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.139/mos-1.6.139.apk"
     },
     "mandatory": false,
-    "notes": "1.6.140：A 收根——分区挂唯一主根（self）、历史迁移、协助通道收口。fw-11。",
-    "releasedAt": "2026-12-17T16:47:21+08:00",
-    "version": "1.6.140"
+    "notes": "1.6.139：主窗订阅当场重读全盘（交付不靠切窗刷新）；登录先放行、配置后台恢复；协调员结果唤醒主身。fw-11。",
+    "releasedAt": "2026-12-17T10:52:40+08:00",
+    "version": "1.6.139"
   }
 }
