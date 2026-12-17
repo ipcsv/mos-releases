@@ -1,13 +1,13 @@
 {
   "app": "mos",
   "latest": {
-    "build": 135,
+    "build": 136,
     "downloads": {
-      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.138/mos-1.6.138.apk"
+      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.139/mos-1.6.139.apk"
     },
     "mandatory": false,
-    "notes": "1.6.138：132 重做。投影拼接整拆，主窗唯一入口直读全盘、子窗分区过滤；分区独立记忆/工作区/上下文，三层显式建分区；固件硬门（闲聊/故障禁派活禁搜索、通知只推答案去重、单确认）；登录只留 kk 去模式。fw-11。",
-    "releasedAt": "2026-12-17T08:30:23+08:00",
-    "version": "1.6.138"
+    "notes": "1.6.139：主窗订阅当场重读全盘（交付不靠切窗刷新）；登录先放行、配置后台恢复；协调员结果唤醒主身。fw-11。",
+    "releasedAt": "2026-12-17T10:52:40+08:00",
+    "version": "1.6.139"
   }
 }
