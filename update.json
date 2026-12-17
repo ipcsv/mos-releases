@@ -1,13 +1,1 @@
-{
-  "app": "mos",
-  "latest": {
-    "build": 136,
-    "downloads": {
-      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.139/mos-1.6.139.apk"
-    },
-    "mandatory": false,
-    "notes": "1.6.139：主窗订阅当场重读全盘（交付不靠切窗刷新）；登录先放行、配置后台恢复；协调员结果唤醒主身。fw-11。",
-    "releasedAt": "2026-12-17T10:52:40+08:00",
-    "version": "1.6.139"
-  }
-}
+{"app":"mos","latest":{"version":"1.6.141","build":138,"mandatory":false,"releasedAt":"2026-12-17T19:13:30+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.141/mos-1.6.141.apk"},"notes":"1.6.141：分区挂唯一主根（主窗全盘直读）；二三级分区真建；确认绑问答一条；闲聊先接话、故障直答；终局无交付续办；显式建分区当场真建。fw-11。"}}
