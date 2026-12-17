@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"build":139,"downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.142/mos-1.6.142.apk"},"mandatory":false,"notes":"1.6.142：分区去 lulu 归「我的」三级树、主窗显「主窗」；直答内部标记漏出修复；称呼归一 Wang。fw-11。","releasedAt":"2026-12-17T20:31:29+08:00","version":"1.6.142"}}
+{"app": "mos", "latest": {"build": 140, "downloads": {"android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.143/mos-1.6.143.apk"}, "mandatory": false, "notes": "1.6.143：我方bot 窗手动点开能进，自动切仍拦改指主窗。fw-11。", "releasedAt": "2026-12-17T22:25:39+08:00", "version": "1.6.143"}}
