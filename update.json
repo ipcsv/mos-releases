@@ -1,13 +1,13 @@
 {
   "app": "mos",
   "latest": {
-    "build": 129,
+    "build": 135,
     "downloads": {
-      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.132/mos-1.6.132.apk"
+      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.138/mos-1.6.138.apk"
     },
     "mandatory": false,
-    "notes": "1.6.132：本地路不切焦点、隐藏会话禁成当前会话、帧看门狗留痕、状态文本细化（查上映时间）、假拒绝头与详见文件残句根除、配置清单登记制同步（搜索 key 登录恢复不用重填、下载线路/卡片启停随同步）、登录先恢复再进主窗、设置一行同步状态。fw-11。",
-    "releasedAt": "2026-12-16T21:47:27+08:00",
-    "version": "1.6.132"
+    "notes": "1.6.138：132 重做。投影拼接整拆，主窗唯一入口直读全盘、子窗分区过滤；分区独立记忆/工作区/上下文，三层显式建分区；固件硬门（闲聊/故障禁派活禁搜索、通知只推答案去重、单确认）；登录只留 kk 去模式。fw-11。",
+    "releasedAt": "2026-12-17T08:30:23+08:00",
+    "version": "1.6.138"
   }
 }
