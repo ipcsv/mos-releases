@@ -1,13 +1,13 @@
 {
  "app": "mos",
  "latest": {
-  "version": "1.6.148",
-  "build": 145,
+  "version": "1.6.149",
+  "build": 146,
   "mandatory": false,
-  "releasedAt": "2026-12-18T09:00:16+08:00",
+  "releasedAt": "2026-12-18T10:30:26+08:00",
   "downloads": {
-   "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.148/mos-1.6.148.apk"
+   "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.149/mos-1.6.149.apk"
   },
-  "notes": "1.6.148：子窗发送改道重绑 draft 消报错（人话兜底+失败落账）；登录只留 kk、去模式、去提示、去转圈、配置同步后台先放行。未吹哨，真机过程未验。"
+  "notes": "1.6.149：1-9 根因收口（记忆直查/子窗过滤/artifact 真读/恢复单句/双 mos 归一别名/虚拟 workspace 围栏/canonical 双写 owner 真值化/手动更新源比版/黑盒词表+侧栏去 lulu 化）。未吹哨，真机过程未验。"
  }
 }
