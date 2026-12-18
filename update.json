@@ -1,13 +1,13 @@
 {
  "app": "mos",
  "latest": {
-  "version": "1.6.149",
-  "build": 146,
+  "version": "1.6.147",
+  "build": 144,
   "mandatory": false,
-  "releasedAt": "2026-12-18T10:30:26+08:00",
+  "releasedAt": "2026-12-18T07:57:00+08:00",
   "downloads": {
-   "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.149/mos-1.6.149.apk"
+   "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.147/mos-1.6.147.apk"
   },
-  "notes": "1.6.149：1-9 根因收口（记忆直查/子窗过滤/artifact 真读/恢复单句/双 mos 归一别名/虚拟 workspace 围栏/canonical 双写 owner 真值化/手动更新源比版/黑盒词表+侧栏去 lulu 化）。未吹哨，真机过程未验。"
+  "notes": "1.6.147：148/149 登录并行恢复损坏配置同步，已撤回更新推送，恢复 147。未吹哨。"
  }
 }
