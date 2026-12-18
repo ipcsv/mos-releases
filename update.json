@@ -1,13 +1,13 @@
 {
  "app": "mos",
  "latest": {
-  "version": "1.6.147",
-  "build": 144,
+  "version": "1.6.150",
+  "build": 147,
   "mandatory": false,
-  "releasedAt": "2026-12-18T07:57:00+08:00",
+  "releasedAt": "2026-12-18T13:26:26+08:00",
   "downloads": {
-   "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.147/mos-1.6.147.apk"
+   "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.150/mos-1.6.150.apk"
   },
-  "notes": "1.6.147：148/149 登录并行恢复损坏配置同步，已撤回更新推送，恢复 147。未吹哨。"
+  "notes": "1.6.150：148/149修稳合并（登录串行恢复+同步地基、盖章停损、草稿单一持有）。未吹哨，真机过程待验。"
  }
 }
