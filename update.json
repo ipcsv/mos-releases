@@ -1,1 +1,13 @@
-{"app":"mos","latest":{"version":"1.6.147","build":144,"mandatory":false,"releasedAt":"2026-12-18T07:57:22+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.147/mos-1.6.147.apk"},"notes":"1.6.147：四问题净版。确认单源打标消竞态双确认抑制；id同源assist镜像语义补推；建窗系统直答失败判据黑盒白名单。未吹哨，真机过程未验。"}}
+{
+ "app": "mos",
+ "latest": {
+  "version": "1.6.148",
+  "build": 145,
+  "mandatory": false,
+  "releasedAt": "2026-12-18T09:00:16+08:00",
+  "downloads": {
+   "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.148/mos-1.6.148.apk"
+  },
+  "notes": "1.6.148：子窗发送改道重绑 draft 消报错（人话兜底+失败落账）；登录只留 kk、去模式、去提示、去转圈、配置同步后台先放行。未吹哨，真机过程未验。"
+ }
+}
