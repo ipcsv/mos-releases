@@ -1,13 +1,13 @@
 {
  "app": "mos",
  "latest": {
-  "version": "1.6.151",
-  "build": 148,
+  "version": "1.6.152",
+  "build": 149,
   "mandatory": false,
-  "releasedAt": "2026-12-18T21:47:05+08:00",
+  "releasedAt": "2026-12-19T02:24:32+08:00",
   "downloads": {
-   "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.151/mos-1.6.151.apk"
+   "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.152/mos-1.6.152.apk"
   },
-  "notes": "1.6.151：150五问题逐轮修合并（建窗意图识别、lulu双出口、非主窗增量渲染、幽灵草稿、删窗已删直答）。未吹哨，真机过程待验。"
+  "notes": "1.6.152：②lulu侧别回右+直答owner、③子窗回复同落主根、⑤删窗恢复+黑盒、⑥更新线路开关、⑦登录一档阶段文案。未吹哨，真机过程待验。"
  }
 }
