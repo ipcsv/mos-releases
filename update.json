@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.168","build":165,"mandatory":false,"releasedAt":"2026-12-21T16:10:46+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.168/app-release.apk"},"notes":"168好友统一交互：添加好友第一、整行选中展开再点折叠去箭头去勾、标签笔固定列、好友备注删除只摘关系、三窗挂载移出普通列表（未吹哨）"}}
+{"app":"mos","latest":{"version":"1.6.169","build":166,"mandatory":false,"releasedAt":"2026-12-21T19:21:30+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.169/app-release.apk"},"notes":"宫殿整块按Demo1重做+主窗头像名字状态对齐我方bot"}}
