@@ -1,1 +1,1 @@
-{"app": "mos", "latest": {"version": "1.6.171", "build": 168, "mandatory": false, "releasedAt": "2026-12-21T22:15:01+08:00", "downloads": {"android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.171/app-release.apk"}, "notes": "登录好友第一轮：k归一wang显示保留k、首次配key当场挂模型、未激活可用模型"}}
+{"app":"mos","latest":{"version":"1.6.172","build":169,"mandatory":false,"releasedAt":"2026-12-21T22:48:24+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.172/app-release.apk"},"notes":"登录好友第二轮：选设备高亮当前设备已有数据默认选它、撞设备撞标签提示、坚持创建留密码门"}}
