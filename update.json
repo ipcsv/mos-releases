@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.165","build":162,"mandatory":false,"releasedAt":"2026-12-21T07:15:07+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.165/app-release.apk"},"notes":"165 双边对齐分类入账：主身与bot共用分类内核，未确定落闲聊，否定/版本系统直答有账，diag五键（未吹哨）"}}
+{"app":"mos","latest":{"version":"1.6.166","build":163,"mandatory":false,"releasedAt":"2026-12-21T09:32:44+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.166/app-release.apk"},"notes":"166 R1任务唯一性/R2地点三侧门/R3黑盒出站门（双根同门，未吹哨，R4-R8未做）"}}
