@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.176","build":173,"mandatory":false,"releasedAt":"2026-12-22T05:09:27+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.176/app-release.apk"},"notes":"176 分身配置同步"}}
+{"app":"mos","latest":{"version":"1.6.177","build":174,"mandatory":false,"releasedAt":"2026-12-22T05:48:43+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.177/app-release.apk"},"notes":"177 好友关系IM：kk关系表互加判定、标签拆互加与在线、未激活不能互加"}}
