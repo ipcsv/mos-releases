@@ -1,1 +1,1 @@
-{"app": "mos", "latest": {"version": "1.6.170", "build": 167, "mandatory": false, "releasedAt": "2026-12-21T20:58:59+08:00", "downloads": {"android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.170/app-release.apk"}, "notes": "干活状态核心接回+侧栏折叠稳住+我方bot折叠+新好友预置"}}
+{"app": "mos", "latest": {"version": "1.6.171", "build": 168, "mandatory": false, "releasedAt": "2026-12-21T22:15:01+08:00", "downloads": {"android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.171/app-release.apk"}, "notes": "登录好友第一轮：k归一wang显示保留k、首次配key当场挂模型、未激活可用模型"}}
