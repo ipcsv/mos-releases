@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.169","build":166,"mandatory":false,"releasedAt":"2026-12-21T19:21:30+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.169/app-release.apk"},"notes":"宫殿整块按Demo1重做+主窗头像名字状态对齐我方bot"}}
+{"app": "mos", "latest": {"version": "1.6.170", "build": 167, "mandatory": false, "releasedAt": "2026-12-21T20:58:59+08:00", "downloads": {"android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.170/app-release.apk"}, "notes": "干活状态核心接回+侧栏折叠稳住+我方bot折叠+新好友预置"}}
