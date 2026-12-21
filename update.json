@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.172","build":169,"mandatory":false,"releasedAt":"2026-12-21T22:48:24+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.172/app-release.apk"},"notes":"登录好友第二轮：选设备高亮当前设备已有数据默认选它、撞设备撞标签提示、坚持创建留密码门"}}
+{"app":"mos","latest":{"version":"1.6.173","build":170,"mandatory":false,"releasedAt":"2026-12-21T23:22:51+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.173/app-release.apk"},"notes":"173 撞设备密码门+删除事务"}}
