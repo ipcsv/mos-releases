@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.188","build":185,"mandatory":false,"releasedAt":"2026-12-23T02:39:33+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.188/app-release.apk"},"notes":"188什么原因恒澄清不派活不卡黄"}}
+{"app":"mos","latest":{"version":"1.6.189","build":186,"mandatory":false,"releasedAt":"2026-12-23T03:44:33+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.189/app-release.apk"},"notes":"189合并版：188合入main底座，什么原因恒澄清一条不派活不卡黄、旧QA不刷屏，未吹哨真机复测"}}
