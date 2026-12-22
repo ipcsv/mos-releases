@@ -1,1 +1,1 @@
-{"app": "mos", "latest": {"version": "1.6.186", "build": 183, "mandatory": false, "releasedAt": "2026-12-22T21:01:52+08:00", "downloads": {"android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.186/app-release.apk"}, "notes": "186好友简化+状态灵性+什么原因链"}}
+{"app":"mos","latest":{"version":"1.6.187","build":184,"mandatory":false,"releasedAt":"2026-12-23T01:25:15+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.187/app-release.apk"},"notes":"187 陌生人可达+我的bot进主窗+什么原因干净澄清"}}
