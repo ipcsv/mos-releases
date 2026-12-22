@@ -1,1 +1,1 @@
-{"app": "mos", "latest": {"version": "1.6.178", "build": 175, "mandatory": false, "releasedAt": "2026-12-22T08:12:22+08:00", "downloads": {"android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.178/app-release.apk"}, "notes": "178 强制lulu改普通好友：新账户不自动塞、删守卫全摘、删只摘关系历史归档、标签只认关系表"}}
+{"app":"mos","latest":{"version":"1.6.179","build":176,"mandatory":false,"releasedAt":"2026-12-22T08:50:11+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.179/app-release.apk"},"notes":"179 A对话链第一轮：claim唯一来源QA target、同题延续、派活前判定、简报日期归一"}}
