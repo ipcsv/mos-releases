@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.177","build":174,"mandatory":false,"releasedAt":"2026-12-22T05:48:43+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.177/app-release.apk"},"notes":"177 好友关系IM：kk关系表互加判定、标签拆互加与在线、未激活不能互加"}}
+{"app": "mos", "latest": {"version": "1.6.178", "build": 175, "mandatory": false, "releasedAt": "2026-12-22T08:12:22+08:00", "downloads": {"android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.178/app-release.apk"}, "notes": "178 强制lulu改普通好友：新账户不自动塞、删守卫全摘、删只摘关系历史归档、标签只认关系表"}}
