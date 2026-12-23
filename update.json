@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.194","build":191,"mandatory":false,"releasedAt":"2026-12-23T15:54:52+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.194/app-release.apk"},"notes":"状态显示更准，引用和排队更稳"}}
+{"app":"mos","latest":{"version":"1.6.195","build":192,"mandatory":false,"releasedAt":"2026-12-23T17:45:10+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.195/app-release.apk"},"notes":"多件事一起交给我时按顺序一件件办，不串题；办完状态及时变回空闲"}}
