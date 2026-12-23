@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.195","build":192,"mandatory":false,"releasedAt":"2026-12-23T17:45:10+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.195/app-release.apk"},"notes":"多件事一起交给我时按顺序一件件办，不串题；办完状态及时变回空闲"}}
+{"app":"mos","latest":{"version":"1.6.196","build":193,"mandatory":false,"releasedAt":"2026-12-23T19:04:01+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.196/app-release.apk"},"notes":"引用一条消息就是让我再答一遍；多件事排队时能看到前面还有几件、等了多久；查到一半出问题会换个办法再试"}}
