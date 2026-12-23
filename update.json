@@ -1,1 +1,1 @@
-{"app": "mos", "latest": {"version": "1.6.190", "build": 187, "mandatory": false, "releasedAt": "2026-12-23T07:30:36+08:00", "downloads": {"android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.190/app-release.apk"}, "notes": "190旧acked账收口：跨升级旧acked静默收口过期终态、投影统一陈旧旧账不亮黄、交付后回绿，未吹哨真机复测"}}
+{"app":"mos","latest":{"version":"1.6.191","build":188,"mandatory":false,"releasedAt":"2026-12-23T09:59:00+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.191/app-release.apk"},"notes":"191启动落点回主窗+合并main"}}
