@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.196","build":193,"mandatory":false,"releasedAt":"2026-12-23T19:04:01+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.196/app-release.apk"},"notes":"引用一条消息就是让我再答一遍；多件事排队时能看到前面还有几件、等了多久；查到一半出问题会换个办法再试"}}
+{"app":"mos","latest":{"version":"1.6.197","build":194,"mandatory":false,"releasedAt":"2026-12-23T21:17:55+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.197/app-release.apk"},"notes":"多件事一起办时不会串题或重复办同一件；查到一半出问题会换个办法再试，实在没办成会明确告诉你"}}
