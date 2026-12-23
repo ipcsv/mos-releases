@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.193","build":190,"mandatory":false,"releasedAt":"2026-12-23T14:18:50+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.193/app-release.apk"},"notes":"193本地直答+内部词边界+纯引用不派活+完成摘要规范"}}
+{"app":"mos","latest":{"version":"1.6.194","build":191,"mandatory":false,"releasedAt":"2026-12-23T15:54:52+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.194/app-release.apk"},"notes":"状态显示更准，引用和排队更稳"}}
