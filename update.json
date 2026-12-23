@@ -1,1 +1,1 @@
-{"app": "mos", "latest": {"version": "1.6.201", "build": 198, "mandatory": false, "releasedAt": "2026-12-24T04:41:14+08:00", "downloads": {"android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.201/app-release.apk"}, "notes": "两件事一起交代时各自独立办理、各自汇报，不再串到一起；中途出问题换办法重试，实在没办成会说清卡在哪一步"}}
+{"app":"mos","latest":{"version":"1.6.202","build":199,"mandatory":false,"releasedAt":"2026-12-24T07:12:53+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.202/app-release.apk"},"notes":"两件事一起交给我时不会互相打断没办成；云端备份没成功时会直接告诉你卡在哪一步"}}
