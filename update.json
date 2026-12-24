@@ -1,1 +1,1 @@
-{"app": "mos", "latest": {"version": "1.6.209", "build": 206, "mandatory": false, "releasedAt": "2026-12-25T02:04:38+08:00", "downloads": {"android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.209/app-release.apk"}, "notes": "同步上游新版，修复一批聊天、侧栏、备份与模型选择问题；模型页与上下文压缩控件有更新，日常链路保持原样"}}
+{"app":"mos","latest":{"version":"1.6.210","build":207,"mandatory":false,"releasedAt":"2026-12-25T04:31:32+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.210/app-release.apk"},"notes":"固件首包真实闭环：检查更新真拉取验签切换回滚、账面可核；修复全量恢复后对方文本不显示"}}
