@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.202","build":199,"mandatory":false,"releasedAt":"2026-12-24T07:12:53+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.202/app-release.apk"},"notes":"两件事一起交给我时不会互相打断没办成；云端备份没成功时会直接告诉你卡在哪一步"}}
+{"app":"mos","latest":{"version":"1.6.203","build":200,"mandatory":false,"releasedAt":"2026-12-24T12:29:15+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.203/app-release.apk"},"notes":"云端备份不用输密码了，输入「确认」就能备份；备份状态刷新更及时"}}
