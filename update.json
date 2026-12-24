@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.203","build":200,"mandatory":false,"releasedAt":"2026-12-24T12:29:15+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.203/app-release.apk"},"notes":"云端备份不用输密码了，输入「确认」就能备份；备份状态刷新更及时"}}
+{"app":"mos","latest":{"version":"1.6.204","build":201,"mandatory":false,"releasedAt":"2026-12-24T14:05:34+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.204/app-release.apk"},"notes":"本地备份改成完整备份，全部窗口和工作区都带走，空工作区也记在清单里；备份和恢复完成时会弹窗告诉你结果，点确认才关"}}
