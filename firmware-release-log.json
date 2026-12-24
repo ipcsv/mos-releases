@@ -238,5 +238,22 @@
     },
     "sha256": "26b6133642c78893ffec9b410263c7e795d25942939d6fdb03a67c87243b4d27",
     "published_at": "2026-12-14T11:03:31.665710+00:00"
+  },
+  {
+    "id": "lua-fw-1",
+    "version": 1,
+    "kind": "lua_firmware",
+    "injection_points": [
+      "on_message",
+      "on_explicit_window"
+    ],
+    "permissions": [
+      "storage.get",
+      "storage.put",
+      "window.ensure",
+      "window.snapshot"
+    ],
+    "sha256": "30b45f442dc9282174c776298272c063ff5536d13dd7d0d6b2e4c20f30ccc173",
+    "published_at": "2026-12-24T19:33:23.336308+00:00"
   }
 ]
