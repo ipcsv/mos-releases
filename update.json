@@ -1,1 +1,13 @@
-{"app":"mos","latest":{"version":"1.6.214","build":211,"mandatory":false,"releasedAt":"2026-12-25T13:23:14+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.214/mos214.apk"},"notes":"多件事一起办时排队更稳、不重复办；问固件版本能直接答；分区里双方回答看得更全"}}
+{
+  "app": "mos",
+  "latest": {
+    "version": "1.6.214",
+    "build": 211,
+    "mandatory": false,
+    "releasedAt": "2026-12-25T13:23:14+08:00",
+    "downloads": {
+      "android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.214/app-release.apk"
+    },
+    "notes": "多件事一起办时排队更稳、不重复办；问固件版本能直接答；分区里双方回答看得更全"
+  }
+}
