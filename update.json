@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.217","build":214,"mandatory":false,"releasedAt":"2026-12-25T17:02:26+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.217/mos217.apk"},"notes":"回答尽量排版好读：天气和数值成表，新闻一条一张卡，调查有时间线，长回答先结论再分层，不再一堵字"}}
+{"app":"mos","latest":{"version":"1.6.218","build":215,"mandatory":false,"releasedAt":"2026-12-25T17:31:14+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.218/mos218.apk"},"notes":"新闻和调查回答排版更干净，不再冒出看不懂的符号和英文标记，每条标题、时间和来源都跟条走"}}
