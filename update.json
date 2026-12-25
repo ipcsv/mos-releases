@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.218","build":215,"mandatory":false,"releasedAt":"2026-12-25T17:31:14+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.218/mos218.apk"},"notes":"新闻和调查回答排版更干净，不再冒出看不懂的符号和英文标记，每条标题、时间和来源都跟条走"}}
+{"app":"mos","latest":{"version":"1.6.219","build":216,"mandatory":false,"releasedAt":"2026-12-25T18:29:18+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.219/mos-1.6.219.apk"},"notes":"说话更干净实在：只说办成没办成卡在哪，不再冒出看不懂的内部说法；没办成会说清试了几次、卡在哪；没说清时只问一句具体的，不乱答"}}
