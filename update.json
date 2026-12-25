@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.210","build":207,"mandatory":false,"releasedAt":"2026-12-25T04:31:32+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.210/app-release.apk"},"notes":"固件首包真实闭环：检查更新真拉取验签切换回滚、账面可核；修复全量恢复后对方文本不显示"}}
+{"app":"mos","latest":{"version":"1.6.211","build":208,"mandatory":false,"releasedAt":"2026-12-25T09:29:37+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.211/app-release.apk"},"notes":"LF-2 分类迁入固件：闲聊生活工作归一纠正未知落闲聊；更新标题改 mos；固件包 v2"}}
