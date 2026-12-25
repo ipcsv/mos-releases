@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.215","build":212,"mandatory":false,"releasedAt":"2026-12-25T14:12:10+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.215/app-release.apk"},"notes":"固件检查更新能拉到新版了；长按图标的安全启动能打开了；两件事一起办完时答案之间有分隔线更好读；云端备份说明更清楚"}}
+{"app":"mos","latest":{"version":"1.6.216","build":213,"mandatory":false,"releasedAt":"2026-12-25T16:30:25+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.216/mos216.apk"},"notes":"回答更丰富好读：结论在前，数值成表，结构能画图；多件事一起办完时每件有自己的标题，不再用分隔线"}}
