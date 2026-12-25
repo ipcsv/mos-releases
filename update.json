@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.211","build":208,"mandatory":false,"releasedAt":"2026-12-25T09:29:37+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.211/app-release.apk"},"notes":"LF-2 分类迁入固件：闲聊生活工作归一纠正未知落闲聊；更新标题改 mos；固件包 v2"}}
+{"app":"mos","latest":{"version":"1.6.212","build":209,"mandatory":false,"releasedAt":"2026-12-25T11:11:56+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.212/app-release.apk"},"notes":"LF-3 海马体跨窗接茬+闲聊分区回答可见+没接住不双发旧图不串+未完成追问；固件包 v3"}}
