@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.213","build":210,"mandatory":false,"releasedAt":"2026-12-25T12:13:56+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.213/app-release.apk"},"notes":"接话更连贯，刚才聊的事不会被旧话题带偏；固件版本显示更准"}}
+{"app":"mos","latest":{"version":"1.6.214","build":211,"mandatory":false,"releasedAt":"2026-12-25T13:23:14+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.214/mos214.apk"},"notes":"多件事一起办时排队更稳、不重复办；问固件版本能直接答；分区里双方回答看得更全"}}
