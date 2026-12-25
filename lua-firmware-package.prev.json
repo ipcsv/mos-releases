@@ -1,0 +1,39 @@
+{
+  "checksum": "3b2d6578",
+  "content": "-- mos 默认固件 default_159：复现 1.6.159 行为 + 161 第1轮\n-- 显式开窗自然句式解析（on_explicit_window）。模型自己\n-- 分区，固件只搬运提议/解析句式；热更包可改判 topic（可回\n-- 「大类/细分」完整路径）、读纠正偏好。唯一宿主能力\n-- host.call(domain, operation, payload)，返回\n-- { ok = true, data = ... } 或 { ok = false, error = {code,message} }。\n-- 默认包权限（底座声明）：window.ensure + window.snapshot\n-- + storage.get/put。Lua 只提议 category/project 路径，\n-- 真建窗/回执/硬门全在底座，Lua 不报成功。\n\nfunction on_message(ctx)\n  local proposed = ctx.proposed_topic or \"\"\n  if proposed ~= \"\" then return proposed end\n  return ctx.text or \"\"\nend\n\n-- 显式开窗自然句式：大类只认 ctx.known_categories 精确\n-- 命中，不猜新大类；任一步不成立回 \"\"（no_match）。\n-- 覆盖：大类+里面/下面/下/里+(单独)开/新建/创建+(一个|个)\n-- +细分+窗、在大类下面开个细分窗、给大类单独开细分窗、\n-- 大类下的细分窗，开一个、把细分窗开在大类下面。\nlocal function starts(s, p) return s:sub(1, #p) == p end\nlocal function ends(s, p) return p == \"\" or s:sub(-#p) == p end\n\nlocal function strip_tail_punct(s)\n  while true do\n    local done = true\n    for _, p in ipairs({ \"。\", \"！\", \"!\", \" \", \"吧\" }) do\n      if ends(s, p) and #s > #p then\n        s = s:sub(1, #s - #p)\n        done = false\n      end\n    end\n    if done then return s end\n  end\nend\n\nlocal function clean_project(s)\n  s = strip_tail_punct(s)\n  if ends(s, \"窗口\") then s = s:sub(1, #s - #\"窗口\")\n  elseif ends(s, \"窗\") then s = s:sub(1, #s - #\"窗\") end\n  s = strip_tail_punct(s)\n  if s == \"\" or #s > 20 then return nil end\n  for _, bad in ipairs({ \"，\", \",\", \"。\", \"；\", \";\", \"、\", \"/\", \"？\", \"?\", \"：\", \":\" }) do\n    if s:find(bad, 1, true) then return nil end\n  end\n  return s\nend\n\nlocal ACTIONS = { \"单独新建\", \"单独创建\", \"单独开\", \"新建\", \"创建\", \"开\", \"建\" }\nlocal LOCS = { \"里面\", \"下面\", \"下边\", \"里边\", \"下\", \"里\", \"中\" }\n\nfunction on_explicit_window(ctx)\n  local raw_text = (ctx.text or \"\"):gsub(\"^%s+\", \"\")\n  local t = strip_tail_punct(raw_text)\n  if t == \"\" or #t > 60 then return \"\" end\n  for _, p in ipairs({ \"请\", \"麻烦\" }) do\n    if starts(t, p) then t = t:sub(#p + 1) end\n  end\n  local cats = {}\n  for _, c in ipairs(ctx.known_categories or {}) do\n    if type(c) == \"string\" and c ~= \"\" then cats[#cats + 1] = c end\n  end\n  table.sort(cats, function(a, b) return #a > #b end)\n  for _, cat in ipairs(cats) do\n    -- 把细分窗开在大类下面 / 将细分窗开在大类里\n    for _, head in ipairs({ \"把\", \"将\" }) do\n      if starts(t, head) then\n        local rest = t:sub(#head + 1)\n        local marker = \"窗开在\" .. cat\n        local i = rest:find(marker, 1, true)\n        if i then\n          local tail = rest:sub(i + #marker)\n          for _, loc in ipairs(LOCS) do\n            if tail == loc then\n              local proj = clean_project(rest:sub(1, i - 1) .. \"窗\")\n              if proj then return cat .. \"/\" .. proj end\n            end\n          end\n        end\n      end\n    end\n    -- 大类下的细分窗，开一个 / 大类下面的细分窗开个\n    for _, loc in ipairs({ \"下面的\", \"里面的\", \"下的\", \"里的\" }) do\n      local head = cat .. loc\n      if starts(t, head) then\n        local rest = t:sub(#head + 1)\n        for _, tail in ipairs({ \"，开一个\", \",开一个\", \"，开个\", \",开个\",\n                                \"开一个\", \"开个\", \"，新建一个\", \"新建一个\" }) do\n          if ends(rest, tail) then\n            local raw = rest:sub(1, #rest - #tail)\n            local proj = clean_project(raw)\n            if proj then return cat .. \"/\" .. proj end\n          end\n        end\n      end\n    end\n    -- (在)大类+方位+动作+细分窗 / 给大类+(单独)动作+细分窗\n    local bodies = {}\n    if starts(t, cat) then bodies[#bodies + 1] = t:sub(#cat + 1) end\n    if starts(t, \"在\" .. cat) then bodies[#bodies + 1] = t:sub(#(\"在\" .. cat) + 1) end\n    if starts(t, \"给\" .. cat) then bodies[#bodies + 1] = t:sub(#(\"给\" .. cat) + 1) end\n    if starts(t, \"为\" .. cat) then bodies[#bodies + 1] = t:sub(#(\"为\" .. cat) + 1) end\n    for _, body in ipairs(bodies) do\n      for _, loc in ipairs(LOCS) do\n        if starts(body, loc) then body = body:sub(#loc + 1) break end\n      end\n      for _, act in ipairs(ACTIONS) do\n        if starts(body, act) then\n          -- 动作后剥量词，余下须以窗/窗口结尾（内联，\n          -- 不抽 helper：解释器对该闭包返回异常）。\n          local rest = body:sub(#act + 1)\n          for _, q in ipairs({ \"一个\", \"个\", \"一\" }) do\n            if starts(rest, q) then rest = rest:sub(#q + 1) break end\n          end\n          if ends(rest, \"窗\") or ends(rest, \"窗口\") then\n            local proj = clean_project(rest)\n            if proj then return cat .. \"/\" .. proj end\n          end\n        end\n      end\n    end\n  end\n  return \"\"\nend\n",
+  "entry": "on_message",
+  "firmware_api": "1.0",
+  "id": "lua-fw-1",
+  "injection_points": [
+    "on_message",
+    "on_explicit_window"
+  ],
+  "kind": "lua_firmware",
+  "limits": {
+    "max_hook_calls": 64,
+    "max_source_bytes": 524288,
+    "max_wall_ms": 2000
+  },
+  "manifest": {
+    "api_version": 1,
+    "capabilities": [
+      "storage.get",
+      "storage.put",
+      "window.ensure",
+      "window.snapshot"
+    ],
+    "entry_points": [
+      "on_message",
+      "on_explicit_window"
+    ]
+  },
+  "permissions": [
+    "storage.get",
+    "storage.put",
+    "window.ensure",
+    "window.snapshot"
+  ],
+  "runtime": "lua_dardo_enhanced",
+  "signature": "512a234fe2d3c65b758b86a581adf4ae701158d3c4f5d572fe7e6b0eb70bdac684698dbe5de5d1eafc49527189ca35d50ee13e7e6c7af4c511d2157f2726d303",
+  "version": 1
+}
