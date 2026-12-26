@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.230","build":227,"mandatory":false,"releasedAt":"2026-12-26T16:53:26+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.230/mos-230.apk"},"notes":"好友头像统一候选解析：顶栏侧栏显示真头像、旧错误记录自动纠正"}}
+{"app": "mos", "latest": {"version": "1.6.231", "build": 228, "mandatory": false, "releasedAt": "2026-12-26T20:11:16+08:00", "downloads": {"android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.231/mos-231.apk"}, "notes": "高级权限可选模块（Shizuku与root分开授权）；浏览器登录态下载/工作区上传/长页分段读/验证码停手接管"}}
