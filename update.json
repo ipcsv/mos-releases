@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.227","build":224,"mandatory":false,"releasedAt":"2026-12-26T10:01:37+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.227/mos-1.6.227.apk"},"notes":"227：头像不再闪烁；纯文本继续改图接住上一版不用重附，如帽子再换成黑色；快速配 key 名称栏可给自定义1/2/3改名，与设置供应商名同步。"}}
+{"app":"mos","latest":{"version":"1.6.228","build":225,"mandatory":false,"releasedAt":"2026-12-26T14:58:06+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.228/mos-228.apk"},"notes":"LF-7 空间交付原语"}}
