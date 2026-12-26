@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.229","build":226,"mandatory":false,"releasedAt":"2026-12-26T16:00:26+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.229/mos-229.apk"},"notes":"找文件真下载整理附件交付、429自适应降速、好友头像自愈、我的bot折叠、版本说明"}}
+{"app":"mos","latest":{"version":"1.6.230","build":227,"mandatory":false,"releasedAt":"2026-12-26T16:53:26+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.230/mos-230.apk"},"notes":"好友头像统一候选解析：顶栏侧栏显示真头像、旧错误记录自动纠正"}}
