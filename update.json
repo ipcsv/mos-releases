@@ -1,1 +1,1 @@
-{"app": "mos", "latest": {"version": "1.6.232", "build": 229, "mandatory": false, "releasedAt": "2026-12-26T21:10:54+08:00", "downloads": {"android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.232/mos-232.apk"}, "notes": "说用浏览器打开就真打开分段读；找图下载后直接把图片发给你"}}
+{"app": "mos", "latest": {"version": "1.6.233", "build": 230, "mandatory": false, "releasedAt": "2026-12-26T22:10:04+08:00", "downloads": {"android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.233/mos-233.apk"}, "notes": "浏览器和你共用同一个，显式浏览器真打开分段读不用搜索接口凑；没办完不先报办好了；找图图片直接发给你"}}
