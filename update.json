@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.246","build":243,"mandatory":false,"releasedAt":"2026-12-27T23:08:01+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.246/mos-1.6.246.apk"},"notes":"246回滚230基线:透传折叠一task一卡默认折叠终态一条通知+图片227终态真值门+LF-9/LF-10接驳口,未吹哨"}}
+{"app":"mos","latest":{"version":"1.6.247","build":244,"mandatory":false,"releasedAt":"2026-12-28T01:01:14+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.247/mos-1.6.247.apk"},"notes":"247纯文本续改绑上一版+海马体连续优先累积迁移打捞标题三态+拆硬编码状态模型回应debug,未吹哨"}}
