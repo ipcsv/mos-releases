@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.240","build":237,"mandatory":false,"releasedAt":"2026-12-27T11:40:59+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.240/mos-240.apk"},"notes":"240追加重找规范化:redo_find多找新图交付问调查,兜底废除,终态stop_reason,锁定锚,无账拒绝,复合比较"}}
+{"app":"mos","latest":{"version":"1.6.241","build":238,"mandatory":false,"releasedAt":"2026-12-27T13:28:54+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.241/mos-241.apk"},"notes":"241复合拆件旧图隔离：两型号拆子件、旧图不串、确认只说一次、资料不以在售为门槛"}}
