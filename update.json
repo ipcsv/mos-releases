@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.248","build":245,"mandatory":false,"releasedAt":"2026-12-28T04:03:37+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.248/mos-248.apk"},"notes":"接着改图修好了：改完一张直接说红色这样的短句，就会照着上一版接着改出新图，不用重发图片，也不会反问你要不要重试；这段对话会好好落在闲聊区，不会丢"}}
+{"app":"mos","latest":{"version":"1.6.249","build":246,"mandatory":false,"releasedAt":"2026-12-28T05:28:22+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.249/mos-249.apk"},"notes":"LF接驳补齐:R1装配渲染真挂载+R2透传接线+R3真socket与绕过拦截"}}
