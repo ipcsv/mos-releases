@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.242","build":239,"mandatory":false,"releasedAt":"2026-12-27T14:37:52+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.242/mos242.apk"},"notes":"242复合ANR收口:串行/单飞/终态/焦点"}}
+{"app":"mos","latest":{"version":"1.6.243","build":240,"mandatory":false,"releasedAt":"2026-12-27T16:40:46+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.243/mos-1.6.243.apk"},"notes":"243 Mika运行过程外挂:过程卡折叠展开详情完成一行+悬浮预览窗+浏览器租约真等待+单次导出,未吹哨"}}
