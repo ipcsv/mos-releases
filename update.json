@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.253","build":250,"mandatory":false,"releasedAt":"2026-12-28T12:57:56+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.253/mos-253.apk"},"notes":""}}
+{"app":"mos","latest":{"version":"1.6.254","build":251,"mandatory":false,"releasedAt":"2026-12-28T13:25:55+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.254/mos-254.apk"},"notes":"原来那个自动出现的更新提示恢复了；有固件更新时会在它下面多一行，应用和固件分开点"}}
