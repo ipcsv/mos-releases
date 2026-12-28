@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.256","build":253,"mandatory":false,"releasedAt":"2026-12-28T15:28:56+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.256/mos-256-app-release.apk"},"notes":""}}
+{"app":"mos","latest":{"version":"1.6.257","build":254,"mandatory":false,"releasedAt":"2026-12-29T00:03:16+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.257/mos-257.apk"},"notes":"257 四真钩子与交付硬门收口"}}
