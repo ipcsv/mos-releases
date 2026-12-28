@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.249","build":246,"mandatory":false,"releasedAt":"2026-12-28T05:28:22+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.249/mos-249.apk"},"notes":"LF接驳补齐:R1装配渲染真挂载+R2透传接线+R3真socket与绕过拦截"}}
+{"app":"mos","latest":{"version":"1.6.250","build":247,"mandatory":false,"releasedAt":"2026-12-28T09:22:43+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.250/mos-1.6.250.apk"},"notes":"Kelivo拆分R4首次编译垂直切片:模块注册校验+消息最小链路"}}
