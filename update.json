@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.269","build":266,"mandatory":false,"releasedAt":"2026-12-29T20:43:45+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.269/mos-1.6.269.apk"},"notes":"answer port"}}
+{"app": "mos", "latest": {"version": "1.6.270", "build": 267, "mandatory": false, "releasedAt": "2026-12-30T01:59:39+08:00", "downloads": {"android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.270/mos-1.6.270.apk"}, "notes": "gear manage + check update dual"}}
