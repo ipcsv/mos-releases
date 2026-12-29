@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.266","build":263,"mandatory":false,"releasedAt":"2026-12-29T16:56:54+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.266/mos-1.6.266.apk"},"notes":"请求注入"}}
+{"app":"mos","latest":{"version":"1.6.267","build":264,"mandatory":false,"releasedAt":"2026-12-29T17:52:27+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.267/mos-1.6.267.apk"},"notes":"intent"}}
