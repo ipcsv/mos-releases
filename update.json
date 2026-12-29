@@ -1,1 +1,1 @@
-{"app": "mos", "latest": {"version": "1.6.258", "build": 255, "mandatory": false, "releasedAt": "2026-12-29T08:43:05+08:00", "downloads": {"android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.258/mos-258.apk"}, "notes": "258 三气泡单终态+安装直达系统安装器"}}
+{"app":"mos","latest":{"version":"1.6.259","build":256,"mandatory":false,"releasedAt":"2026-12-29T12:16:00+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.259/mos-1.6.259.apk"},"notes":"回滚249基线，固件更新按钮接回，拔宫殿更新入口"}}
