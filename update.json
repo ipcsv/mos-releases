@@ -1,1 +1,1 @@
-{"app":"mos","latest":{"version":"1.6.257","build":254,"mandatory":false,"releasedAt":"2026-12-29T00:03:16+08:00","downloads":{"android":"https://github.com/ipcsv/mos-releases/releases/download/v1.6.257/mos-257.apk"},"notes":"257 四真钩子与交付硬门收口"}}
+{"app": "mos", "latest": {"version": "1.6.258", "build": 255, "mandatory": false, "releasedAt": "2026-12-29T08:43:05+08:00", "downloads": {"android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.258/mos-258.apk"}, "notes": "258 三气泡单终态+安装直达系统安装器"}}
