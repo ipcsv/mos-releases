@@ -1,1 +1,1 @@
-{"app": "mos", "latest": {"version": "1.6.270", "build": 267, "mandatory": false, "releasedAt": "2026-12-30T01:59:39+08:00", "downloads": {"android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.270/mos-1.6.270.apk"}, "notes": "gear manage + check update dual"}}
+{"app": "mos", "latest": {"version": "1.6.271", "build": 268, "mandatory": false, "releasedAt": "2026-12-30T08:57:39+08:00", "downloads": {"android": "https://github.com/ipcsv/mos-releases/releases/download/v1.6.271/mos-1.6.271.apk"}, "notes": "core four ports into firmware"}}
