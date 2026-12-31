@@ -1,0 +1,13 @@
+{
+  "version": 68,
+  "encoding": "zlib+base64",
+  "parts": [
+    "part1.lua",
+    "part2.lua",
+    "part3.lua",
+    "part4.lua"
+  ],
+  "main_bytes": 4035859,
+  "main_sha256": "4678b8bd92be098aa17daba97039764a80649529901a1bd45c014a84898b30ab",
+  "compressed_bytes": 1105870
+}
